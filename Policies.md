@@ -1,0 +1,10 @@
+## Welcome to the WalkieTalkies wiki! 
+**Here we discuss our policies and how we organize our Github spaces to be successful.**
+
+* **_READme_** is used [learn more about READme!](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) 
+
+* **_Issues_** are created when a new task needs to be completed. One scrum team member is assigned to an issue to indicate that it's their job to complete it. Sometimes, multiple scrum team members can be assigned to one issue to collaborate on it. Milestones are also added to indicate the week of the assignment. [Click here to learn more about issues!](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
+
+* Our **_Project Board_** is where issues are displayed. Four columns called 'To Do', 'In Progress', 'In Review', and 'Complete' are used to indicate the progress made on a particular issue. The issues start in the 'To Do' column. When at least one task is completed and checked off in an issue, it gets moved to 'In Progress'. When all tasks are completed, the issue is moved to 'In Review'. At this point, each team member will look over the issue and confirm that it is finished, and the issue will be moved to the 'Completed' column. [Click to learn more about project boards!](https://docs.github.com/en/issues/organizing-your-work-with-project-boards/managing-project-boards/about-project-boards) 
+
+
