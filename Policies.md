@@ -1,4 +1,4 @@
-## Welcome to the WalkieTalkies wiki! 
+## Policies
 **Here we discuss our policies and how we organize our Github spaces to be successful.**
 
 * **_READme_** is used [learn more about READme!](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) 
