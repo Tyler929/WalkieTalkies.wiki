@@ -1,7 +1,7 @@
 ## Policies
 **Here we discuss our policies and how we organize our Github spaces to be successful.**
 
-* **_READme_** is used [learn more about READme!](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) 
+* Our **_READme_** is used for time boxed entries every week and keeping team members accountable for their weekly assignments. We also included a short website description, a picture of our homepage, and a table of contents for easy navigation. Everything we implement into our READme has the purpose of making it easy for users to access and explore. [Click here to learn more about READme!](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) 
 
 * **_Issues_** are created when a new task needs to be completed. One scrum team member is assigned to an issue to indicate that it's their job to complete it. Sometimes, multiple scrum team members can be assigned to one issue to collaborate on it. Milestones are also added to indicate the week of the assignment. [Click here to learn more about issues!](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
