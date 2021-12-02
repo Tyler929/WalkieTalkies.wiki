@@ -9,7 +9,9 @@ Purple theme with circular image elements
 
 - Use bootstrap to execute main design elements
 
-- Make sure extends and jinja is executed correctly 
+- Make sure extends and jinja is executed correctly
+
+- Design [Design Padlet ](https://padlet.com/kamya04mahendru/u2t64vrl8q6bjdic)
 ## Ideas 
 - Font: Still deciding on 
 
