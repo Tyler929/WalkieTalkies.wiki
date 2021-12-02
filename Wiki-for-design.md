@@ -8,4 +8,4 @@ Use bootstrap to execute main design elements
 ## Ideas 
 Font: Still deciding on 
 Color: Purple/ Lavender 
-Wireframe: In Progress
+Wireframe: [In progress](https://www.canva.com/design/DAEomzY4HxE/cmAvGTtzra4ZWqweLoajSA/view?utm_content=DAEomzY4HxE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
