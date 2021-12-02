@@ -13,5 +13,7 @@ To get past troubles with overlapping commits, we added a feature in slack to co
 If our team runs into trouble with overlapping merges, we will revert to pull requests and introduce different branching techniques in order to avoid conflicts within code segments. In our slack, we have a complete history of commits which includes a request for each member during every commit.
 
 Step 1: Add plan to commit / whats being committed under our thread in our channel. 
+
 Step 2: Wait for approval from git hub admin (Katie).
+
 Step 3: Be happy because your commit was successful. 
