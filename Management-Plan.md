@@ -45,7 +45,7 @@ Our Project Board is where issues are displayed. Four columns called 'To Do', 'I
 
 # Design Plan
 Purple theme with circular image elements 
-## Requirements 
+### Requirements 
 - Make sure that all pages flow fluidly and are the same between one another 
 
 - Making a switch between the background purple to a dynamic back ground
@@ -57,7 +57,7 @@ Purple theme with circular image elements
 - Make sure extends and jinja is executed correctly
 
 - Design [Design Padlet ](https://padlet.com/kamya04mahendru/u2t64vrl8q6bjdic)
-## Ideas 
+### Ideas 
 - Font: Still deciding on 
 
 - Color: Purple/ Lavender 
