@@ -13,6 +13,10 @@ If our team runs into trouble with overlapping merges, we will revert to pull re
 
 Step 1: Add plan to commit / whats being committed under our thread in our channel. 
 
-Step 2: Wait for approval from git hub admin (Katie).
+Step 2: Wait for approval from technical officer (Katie).
 
 Step 3: Be happy because your commit was successful. 
+
+### Expectations
+
+All members are done with their work by Friday at 6 pm so the scrum master can add tangibles
