@@ -16,10 +16,6 @@ Step 2: Wait for approval from technical officer (Katie).
 
 Step 3: Be happy because your commit was successful. 
 
-### Expectations
-
-All members are done with their work by Friday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
-
 <br>
 
 # Raspberry Pi Generation 3 Deployment Guide
@@ -63,3 +59,9 @@ Purple theme with circular image elements
 - Color: Purple/ Lavender 
 
 - Wireframe: [In progress](https://www.canva.com/design/DAEomzY4HxE/cmAvGTtzra4ZWqweLoajSA/view?utm_content=DAEomzY4HxE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+
+# Release Day Policies
+### Expectations
+- All members are done with their work by Friday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
+- All task check boxes are completed
+- If group members are unable to complete their work, they will communicate in the slack channel about their issue
