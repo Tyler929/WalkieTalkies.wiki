@@ -62,6 +62,9 @@ Purple theme with circular image elements
 
 # Release Day Policies
 ### Expectations
-- All members are done with their work by Friday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
-- All task check boxes are completed
-- If group members are unable to complete their work, they will communicate in the slack channel about their issue
+- If there is a Friday delivery: 
+  - All members are done with their work by Thursday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
+- If there is a Monday delivery:
+  - All members are done with their work by Sunday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
+- All task check boxes are completed.
+- If group members are unable to complete their work, they will communicate in the slack channel about their issue.
