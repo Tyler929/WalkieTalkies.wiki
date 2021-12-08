@@ -60,6 +60,18 @@ Purple theme with circular image elements
 
 - Wireframe: [In progress](https://www.canva.com/design/DAEomzY4HxE/cmAvGTtzra4ZWqweLoajSA/view?utm_content=DAEomzY4HxE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 
+# Current Create Task Plans
+### Katie
+- Make an rgb feature but with student art or an art facts api
+- Leaning more towards rgb feature
+### Kamya
+- Homework helper webpage with tutoring services 
+### Kaavya
+- Restaurant review webpage
+### Tyler
+- Make a small scavenger hunt for users to interact with
+- Has an art theme
+
 # Release Day Policies
 ### Expectations
 - If there is a Friday delivery: 
