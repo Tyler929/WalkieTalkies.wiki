@@ -78,6 +78,7 @@ Purple theme with circular image elements
   - All members are done with their work by Thursday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
 - If there is a Monday delivery:
   - All members are done with their work by Sunday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
+- If any work is done past 6 pm, those individuals will have to add their own tangibles and move the issue into the correct column to be ready for release day.
 - All task check boxes are completed.
 - If group members are unable to complete their work, they will communicate in the slack channel about their issue.
 
