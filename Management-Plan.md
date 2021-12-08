@@ -68,3 +68,6 @@ Purple theme with circular image elements
   - All members are done with their work by Sunday at 6 pm so the scrum master can add tangibles and there won't be any late work/miscommunication.
 - All task check boxes are completed.
 - If group members are unable to complete their work, they will communicate in the slack channel about their issue.
+
+### Deployment
+- Deployment is on track to happen on 12/9/21 on a Raspberry Pi Generation 3. Our Deployment Manager Kaavya will update the website after a major feature is completed. For example, if all team members finish a minilab or an about me page, Kaavya will update the website. If a team member needs the website updated urgently, they should go directly to Kaavya to see if she can make that possible.
