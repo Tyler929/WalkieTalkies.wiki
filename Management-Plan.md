@@ -26,18 +26,28 @@ Step 2: Set up a virtual environment using the commands prompted by Raspberry pi
 <br>
 <br>
 
-Update Process
+**Update Process**
+
 All on Raspberry pi
+
 Step 1: cd ~/WalkieTalkies
+
 Step 2: virtualenv -p /usr/bin/python3 WalkieTalkies
+
 Step 3: source WalkieTalkie/bin/activate
+
 Step 4: git pull
-Step 5: Shut down rapsberry pi
+
+Step 5: Shut down raspberry pi
+
 Step 6: Turn off raspberry pi and unplug it
+
 Step 7: Plug raspberry pi back in and urn it on
+
 Step 8: Type website url into browser and update should be performed
 
-Nginx Configuration File
+**Nginx Configuration File**
+
 server {
     listen 80;
     listen [::]:80;
@@ -49,19 +59,30 @@ server {
     }
 }
 
-Service Configuration File
+**Service Configuration File**
+
 [Unit]
+
 Description=Gunicorn instance to serve WalkieTalkies web project
+
 After=network.target
 
+
 [Service]
+
 User=pi
+
 Group=www-data
+
 WorkingDirectory=/home/pi/WalkieTalkies
+
 Environment="PATH=/home/pi/WalkieTalkies/WalkieTalkies/bin"
+
 ExecStart=/home/pi/WalkieTalkies/WalkieTalkies/bin/gunicorn --workers 3 --bind unix:WalkieTalkies.sock -m 007 main:app
 
+
 [Install]
+
 WantedBy=multi-user.target
 
 
