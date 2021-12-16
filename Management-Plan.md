@@ -16,6 +16,14 @@ Step 2: Wait for approval from technical officer (Katie).
 
 Step 3: Be happy because your commit was successful. 
 
+
+### Pull Requests
+- When working on a file with another, create a new branch and both create a pull request once committed. Then, merge the new branch created with both codes committed into the main branch named _main_.
+
+Branching procedure: 
+- Only make branch if a pull request is needed or you must when working on the same file(s). 
+- Wait for TO's (Katie) or Github Admins (Tyler) approval.
+
 <br>
 
 # Raspberry Pi Generation 3 Deployment Guide
@@ -144,6 +152,3 @@ Purple theme with circular image elements
 
 ### Deployment
 - Deployment is on track to happen on 12/9/21 on a Raspberry Pi Generation 3. Our Deployment Manager Kaavya will update the website after a major feature is completed. For example, if all team members finish a minilab or an about me page, Kaavya will update the website. If a team member needs the website updated urgently, they should go directly to Kaavya to see if she can make that possible.
-
-### Pull Requests
-- When working on a file with another, create a new branch and both create a pull request once committed. Then, merge the new branch created with both codes committed into the main branch named _main_.
