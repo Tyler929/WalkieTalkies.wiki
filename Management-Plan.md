@@ -18,9 +18,16 @@ Step 3: Be happy because your commit was successful.
 
 
 ### Pull Requests
-- When working on a file with another, create a new branch and both create a pull request once committed. Then, merge the new branch created with both codes committed into the main branch named _main_.
 
-Branching procedure: 
+When working on a file with another, create a new branch and both create a pull request once committed. Then, merge the new branch created with both codes committed into the main branch named _main_.
+
+Branching procedure:
+Step 1: Navigate to the bottom right of your screen of IntelliJ and create the branch.
+Step 2: Update the branch with the code and create pull request.
+Step 3: TO Or Git Admin will approve and pull code. 
+Step 4: Merge the branch into main and you are all set.
+
+Requirements:
 - Only make branch if a pull request is needed or you must when working on the same file(s). 
 - DO NOT name the branch **main** or **walkietalkiebranch**.
 - Wait for TO's (Katie) or Github Admins (Tyler) approval.
