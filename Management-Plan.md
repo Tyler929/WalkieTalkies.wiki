@@ -22,6 +22,7 @@ Step 3: Be happy because your commit was successful.
 
 Branching procedure: 
 - Only make branch if a pull request is needed or you must when working on the same file(s). 
+- DO NOT name the branch **main** or **walkietalkiebranch**.
 - Wait for TO's (Katie) or Github Admins (Tyler) approval.
 
 <br>
