@@ -8,7 +8,15 @@ MVC, **CRUD, FETCH**, Async, REST, **API/Library**
 
 Binary/Hexidecimal 
 
-What is** binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of** 0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a** nibble**
+What is ** binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of** 0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a ** nibble**
+
+Here is a table describing bit/nibble/byte
+it uses base 2 in order to calculate the binary numbers into decimal values
+| Length  | Example |
+| ------------- | ------------- |
+| Bit 1  | 0/1 |
+| Nibble 4 | 1011=11 |
+| Byte 8  | 11111111=256 |
 ```
  // add is positive integer, subtract is negative integer turning on and off a bit turning on 8 bits would be a byte
     function add(n) {
