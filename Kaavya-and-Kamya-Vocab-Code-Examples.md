@@ -6,8 +6,9 @@ MVC, **CRUD, FETCH**, Async, REST, **API/Library**
 **Procedures/Functions, Data/procedural Abstraction**
 **Sort, Search-Linear/Binary,** Blueprints
 
-Binary/Hexidecimal 
+Hexadecimal: 
 
+Binary:
 What is ** binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of** 0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a ** nibble**
 
 Here is a table describing bit/nibble/byte
@@ -46,3 +47,10 @@ it uses base 2 in order to calculate the binary numbers into decimal values
         }
     }
 ```
+```
+hex = parseInt(binary, 2).toString(16);
+        document.getElementById('hexadecimal').innerHTML = hex;
+```
+Lossless Compression: Is essentially when the file size gets compressed but the integrity of the file does not get impacted. An example of this is within the RGB lab in which we manipulated the image data to save space. Another example is when we download files when we download files in a zip it is compresses the data. 
+
+Lossy Compression:
