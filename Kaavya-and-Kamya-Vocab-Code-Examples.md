@@ -152,3 +152,21 @@ from image import image_data
 from crud.app_crud import app_crud
 from pathlib import Path
 ``` 
+REST: is GET,POST,PUT AND DELETE.
+it is used within HTTP servers and within JSON and an example of this is within my api which generates a string of 5 random words it uses rest to get the words from json and then it expresses the json when called in the javascript by changing the DOM
+
+```
+@app.route('/kamya/',methods=['GET', 'POST'])
+def kamya():
+    url = "https://random-words5.p.rapidapi.com/getMultipleRandom"
+
+    querystring = {"count":"5"}
+
+    headers = {
+    'x-rapidapi-host': "random-words5.p.rapidapi.com",
+    'x-rapidapi-key': "baf45032bdmsh1fb0709d81a2d0ep1d1bfejsnb09953cc9b71"
+}
+    response = requests.request("GET", url, headers=headers, params=querystring)
+    return render_template("kamya.html", word=response.json())
+    print(response.text)
+```
