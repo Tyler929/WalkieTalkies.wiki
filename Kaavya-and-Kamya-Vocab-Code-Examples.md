@@ -193,7 +193,7 @@ Attribute: Is within the HTML in which can be called upon in when changing the D
                 document.getElementById("each").style.display = "block";
             }
 ```
-Blueprint: Can simplify how large applications can work allowing the server to go through data more swiftly and more manageable. We imported blueprints within the crud to achieve the same effects.
+Blueprint: Can simplify how large applications can work allowing the server to go through data more swiftly and more manageable. We imported blueprints within the crud to achieve the same effects. It includes the templates and static files to better aid the organization.
 ```
 # blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
 app_crud = Blueprint('crud', __name__,
