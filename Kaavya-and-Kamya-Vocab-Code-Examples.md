@@ -75,13 +75,13 @@ This is an example from our search.html in which the search bar you can fetch da
                     "content-type": "application/json"
                 })
             })
-                // async then replies with response header
-                .then(function (response) {
-                    // prepare HTML search result container for new output
-                    const resultContainer = document.getElementById("result");
-                    // clean up from previous search
-                    while (resultContainer.firstChild) {
-                        resultContainer.removeChild(resultContainer.firstChild);
+              **  // async then replies with response header**
+                **.then(function (response) {**
+                    **// prepare HTML search result container for new output**
+                    **const resultContainer = document.getElementById("result");**
+                    **// clean up from previous search**
+                    **while (resultContainer.firstChild) {**
+                        **resultContainer.removeChild(resultContainer.firstChild);**
                     }
                     // trap error response from Web API
                     if (response.status !== 200) {
