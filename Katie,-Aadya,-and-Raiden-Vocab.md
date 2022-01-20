@@ -20,13 +20,41 @@
 
 
 
+
 # Binary/Hexadecimal, Bit, Nibble, Byte 
 - **Binary:** based around a 2 digit system of 0s and 1s that represent data
 - **Hexadecimal:** based around 0-9 and A-F characters that represent data
 - **Byte:** consists of 8 bits
 - **Bit:** unit of data that is made up of binary
 - **Nibble:** Half of a byte (4 bits)
-- **Ex:** [binary.html](https://github.com/katiehickman/m224_seals/blob/main/templates/binary.html#L28)
+- **Ex:**
+```
+const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
+    // return string with current value of each bit
+    function getBits() {
+        let bits = "";
+        for(let i = 0; i < BITS; i++) {
+            bits = bits + document.getElementById('digit' + i).value;
+        }
+        return bits;
+    }
+    // setter for DOM values
+    function setConversions(binary) {
+        document.getElementById('binary').innerHTML = binary;
+        // DOM assignment to Octal conversion
+        document.getElementById('octal').innerHTML = parseInt(binary, 2).toString(8);
+        // DOM assignment to Hexadecimal conversion
+        document.getElementById('hexadecimal').innerHTML = parseInt(binary, 2).toString(16);
+        // DOM assignment to Decimal conversion
+        document.getElementById('decimal').innerHTML = parseInt(binary, 2).toString(10);
+        /* Hack: show ASCII printable character(s) for each 8 bits
+         DOM assignment by converting decimal https://www.w3schools.com/jsref/jsref_fromcharcode.asp
+         below ASCII for more ideas of where to make changes
+         */
+        let text = String.fromCharCode(parseInt(parseInt(binary, 2).toString(10)));
+        document.getElementById('ascii').innerHTML = text;
+    }
+```
 
 **Data, Data Abstraction:** Reduces complexity, hides unnecessary details and helps us focus on the main idea.
 
@@ -36,7 +64,30 @@
 **Lossy compression** significantly reduces the number of bits stored or transmitted, only allowing for the reconstruction of the most important details. 
 
 **Metadata:** Data, or background information about certain data. 
-- **Ex:** [RGB Lab Code](https://drive.google.com/file/d/1l8uRnTh6FGXMLXf24Frtr56xy2bbJlj_/view?usp=sharing) and [RGB image on website](https://drive.google.com/file/d/1WKKz2eWaX_v9P92rXh2PeYQ86zHK-QTl/view?usp=sharing)
+- **Ex:** 
+```
+def image_data(path=Path("static/rgb/"), img_list=None):  # info: path of static images is defaulted
+    if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
+        img_list = [
+            {'source': "Ceramics 2", 'label': "Katie Hickman", 'file': "katiergbbb.jpeg"},
+        ]
+
+    # info: gather analysis data and metadata for each image, adding attributes to each row in table
+    for img_dict in img_list:
+        # to fix static images
+        file = path / img_dict['file']
+        print(file)
+
+        img_reference = Image.open(file)
+        img_data = img_reference.getdata()  # https://www.geeksforgeeks.org/python-pil-image-getdata/
+        img_dict['format'] = img_reference.format
+        img_dict['mode'] = img_reference.mode
+        img_dict['size'] = img_reference.size
+```
+
+[RGB On Website](https://drive.google.com/file/d/1l8uRnTh6FGXMLXf24Frtr56xy2bbJlj_/view?usp=sharing)
+
+
 
 
 **TCP/IP:** The two primary components of the Internet Protocol suite and allows for computers to communicate across the Internet and networks.
@@ -50,7 +101,10 @@
 **Computer Network:** Interconnected computer networks that can exchange data and share resources with each other. 
 
 **Library:** A library lets coders use already existing code in collections to make coding easier and more efficient. Coders can also code with confidence. 
-	[Flask Libraries](https://github.com/Athena9355/Fire-Alarm/blob/212503475125ca87e9edb79ad2cda05222b2bec7/crud/app_crud.py#L2)
+
+```
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
+```
 
 **Dependencies:** A specific function or library required for a part of the code to run properly
 [Extending](https://github.com/Athena9355/Fire-Alarm/blob/212503475125ca87e9edb79ad2cda05222b2bec7/templates/aadya.html#L4)
@@ -58,7 +112,23 @@
 **GET and POST:**
 - **Get:** Requests data from the server
 - **Post:** Submits data into the server 
-- **Ex:** [main.py](https://github.com/Tyler929/WalkieTalkies/blob/main/main.py#L65)
+- **Ex:** 
+```
+@app.route('/katie', methods=['GET', 'POST'])
+def katie():
+    url = "https://numbersapi.p.rapidapi.com/random/trivia"
+
+    querystring = {"min":"1","max":"100","fragment":"true","json":"true"}
+
+    headers = {
+        'x-rapidapi-host': "numbersapi.p.rapidapi.com",
+        'x-rapidapi-key': "fae3fd2dd7mshb51665dc058f9ecp12ba4djsn73ae03643dfa"
+    }
+    response = requests.request("GET", url, headers=headers, params=querystring)
+    return render_template("katie.html", numbers=response.json())
+    print(response.text)
+```
+
 
 **Import:** Importing allows references to external code or libraries, which makes coding much easier.
 [Importing](https://github.com/Athena9355/Fire-Alarm/blob/212503475125ca87e9edb79ad2cda05222b2bec7/templates/aadya.html#L4)
@@ -104,7 +174,17 @@ display(sum)
 **OOP:** Object Oriented Programming, essentially a programming language in which is based around Classes and Objects, which are the variables and such that are ‘utilized’ by functions and in a sense generalized by Classes based on what happens to those objects.
 
 **Class:** data and functions
-Ex: [model.py](https://drive.google.com/file/d/1FitN3vJsLvuSDaniEhoQZX797_79VdsA/view?usp=sharing)
+- Ex: 
+```
+class Users(db.Model):
+    # define the Users schema
+    userID = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(255), unique=False, nullable=False)
+    email = db.Column(db.String(255), unique=True, nullable=False)
+    password = db.Column(db.String(255), unique=False, nullable=False)
+    phone = db.Column(db.String(255), unique=False, nullable=False)
+```
+
 
 
 **Attribute:** Anything that defines an object, element or file in code. It could be set to specific values or simply a name for later usage. For example in javascript, the line “var x = document.getElementById(id)” will assign the variable x to whatever value is given in some part of the html part itself. An example in one of our code is [here](https://github.com/MadCacti/PARK-tech/blob/main/templates/isbn.html#L12) where the variable “isbn” is assigned whatever value is imputed into the <input> with the id of “isbninput”.
@@ -115,6 +195,52 @@ Ex: [model.py](https://drive.google.com/file/d/1FitN3vJsLvuSDaniEhoQZX797_79VdsA
 An object of the class Users is being created. This object is the database: https://github.com/Athena9355/Fire-Alarm/blob/212503475125ca87e9edb79ad2cda05222b2bec7/crud/model.py#L35 
 
 **CRUD:** CRUD stands for Create, Read, Update, Delete. This includes the [model.py](https://github.com/Tyler929/WalkieTalkies/blob/main/crud/model.py) python file and the [app_crud.py](https://github.com/Tyler929/WalkieTalkies/blob/main/crud/app_crud.py) python file. It also has a templates directory with [crud.html](https://github.com/Tyler929/WalkieTalkies/blob/main/crud/templates/crud/crud.html) and [search.html](https://github.com/Tyler929/WalkieTalkies/blob/main/crud/templates/crud/search.html). The model.py file is the backend definition, which means defining table class and functions for CRUD operations. The crud.html file is the view, which is the frontend html. The app_crud.py is the backend form request and API, which also has routes between model and view.
+- Ex in code:
+```
+    # CRUD create/add a new record to the table
+    # returns self or None on error
+   def create(self):
+        try:
+            # creates a person object from Users(db.Model) class, passes initializers
+            db.session.add(self)  # add prepares to persist person object to Users table
+            db.session.commit()  # SqlAlchemy "unit of work pattern" requires a manual commit
+            return self
+        except IntegrityError:
+            db.session.remove()
+            return None
+
+    # CRUD read converts self to dictionary
+    # returns dictionary
+    def read(self):
+        return {
+            "userID": self.userID,
+            "name": self.name,
+            "email": self.email,
+            "password": self.password,
+            "phone": self.phone,
+            "query": "by_alc"  # This is for fun, a little watermark
+        }
+
+    # CRUD update: updates users name, password, phone
+    # returns self
+    def update(self, name, password="", phone=""):
+        """only updates values with length"""
+        if len(name) > 0:
+            self.name = name
+        if len(password) > 0:
+            self.password = password
+        if len(phone) > 0:
+            self.phone = phone
+        db.session.commit()
+        return self
+
+    # CRUD delete: remove self
+    # None
+    def delete(self):
+        db.session.delete(self)
+        db.session.commit()
+        return None
+```
 
 **Sort:** Sorting helps organize a list or set of items in a specific order. Efficient sorting is important for optimizing the efficiency of other algorithms that require data to be organized.
 
