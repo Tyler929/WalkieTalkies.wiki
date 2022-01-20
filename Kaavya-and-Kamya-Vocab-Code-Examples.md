@@ -57,6 +57,13 @@ Lossless Compression: Is essentially when the file size gets compressed but the 
 
 Lossy Compression: Lossy compression is compressing data in the file by deleting actual things within the file. You are essentially loosing part of the file. In an image that would be taking out pixels within the image to make a less clear image but you can still tell what it is. An example of this is within the RGB lab in which we manipulated the image data to save space.
 
+Sample Pusedo Code
+```
+from PIL import Image
+im = Image.open('x.jpg')
+im.save('x.jpg',"JPEG", quality=70)
+```
+
 Parallel Computing: Is a computer processing technique that processes multiple parts of the program at the same time. The computer can break down multiple complex processes them in components to create a faster and more efficient processing system. This can be done in two ways synchronously and asynchronously.
 
 Asynch: Is a type of parallel processing that allows one to go to another task or procedure in the code while the other one is finishing this is shown in our crud database where the data is being fetched asynchronously and then expressed.
