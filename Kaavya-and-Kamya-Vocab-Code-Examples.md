@@ -128,8 +128,9 @@ def kamya():
             return render_template("kamya.html", name2=name)
     # starting and empty input default
     return render_template("kamya.html", name2="World")
-
+```
 HTML
+```
 <div class="col-12">
         <p>Hello, {{name2}}!</p>
     </div>
