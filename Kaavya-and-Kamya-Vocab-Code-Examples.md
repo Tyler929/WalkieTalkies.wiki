@@ -118,7 +118,7 @@ GET: Asks the server to retrieve some sort of data.
 POST: Is to submit and process the data into the server. 
 
 The earliest example of this can be seen through the greet page. First we get so after the person puts in their name the server takes in that data and post which is post the data into the server or in this case on the computer. We call greet and post as ids within the HTML to express the Greet Code.
-'''
+```
 @app.route('/kamya', methods=['GET', 'POST'])
 def kamya():
     # submit button has been pushed
@@ -128,9 +128,6 @@ def kamya():
             return render_template("kamya.html", name2=name)
     # starting and empty input default
     return render_template("kamya.html", name2="World")
-```
-HTML
-```
 <div class="col-12">
         <p>Hello, {{name2}}!</p>
     </div>
