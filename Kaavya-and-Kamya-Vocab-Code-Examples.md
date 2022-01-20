@@ -170,4 +170,24 @@ def kamya():
     return render_template("kamya.html", word=response.json())
     print(response.text)
 ```
-Attribute: Is within the HTML in which can be called upon in when changing the Dom. For example some HTML attributes can be an A tag SRC for images and href for links are all attributes in html
+Attribute: Is within the HTML in which can be called upon in when changing the Dom. For example some HTML attributes can be an A tag SRC for images and href for links are all attributes in html. Here is some example code in which I call on ids within my html attributes to edit the Dom for my tip calculator.
+```
+ //Calculate Tip
+        function calculateTip() {
+            var billAmt = document.getElementById("billamt").value;
+            var serviceQual = document.getElementById("serviceQual").value;
+            var numOfPeople = document.getElementById("peopleamt").value;
+
+            //validate input
+            if (billAmt === "" || serviceQual == 0) {
+                alert("Please enter values");
+                return;
+            }
+            //Check to see if this input is empty or less than or equal to 1
+            if (numOfPeople === "" || numOfPeople <= 1) {
+                numOfPeople = 1;
+                document.getElementById("each").style.display = "none";
+            } else {
+                document.getElementById("each").style.display = "block";
+            }
+```
