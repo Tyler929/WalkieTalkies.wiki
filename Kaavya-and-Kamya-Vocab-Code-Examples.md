@@ -14,7 +14,7 @@ hex = parseInt(binary, 2).toString(16);
         document.getElementById('hexadecimal').innerHTML = hex;
 ```
 Binary:
-What is** binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of** 0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a ** nibble**
+What is**binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of**0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a **nibble**
 
 Here is a table describing bit/nibble/byte
 it uses base 2 in order to calculate the binary numbers into decimal values
@@ -208,4 +208,302 @@ app_crud = Blueprint('crud', __name__,
                      template_folder='templates/crud/',
                      static_folder='static',
                      static_url_path='assets')
+```
+
+Metadata: Metadata is a set of data that describes other data. 
+
+Computer Network: A computer network is a set of computers that share resources located on a network. They use communication protocols to communicate with each other digitally
+
+TCP/IP: TCP (Transmission Control Protocol) and IP (Internet Protocol) are communication protocols used by computers to communicate across the internet, and is also used for networking computers. 
+
+HTTP: HTTP (HyperText Transfer Protocol) is used to exchange files on the internet and run a web browser. 
+
+Product of TCP/IP Port Forwarding and incudes HTTP:
+https://walkietalkies.cf 
+
+CRUD: CRUD (Create, Read, Update, and Delete) is an acronym for the four functions that are needed to implement a storage application. 
+
+Here is an example of code that involved CRUD:
+```
+def __init__(self, name, email, password, phone):
+   self.name = name
+   self.email = email
+   self.password = password
+   self.phone = phone
+
+# CRUD create/add a new record to the table
+# returns self or None on error
+def create(self):
+   try:
+       # creates a person object from Users(db.Model) class, passes initializers
+       db.session.add(self)  # add prepares to persist person object to Users table
+       db.session.commit()  # SqlAlchemy "unit of work pattern" requires a manual commit
+       return self
+   except IntegrityError:
+       db.session.remove()
+       return None
+
+# CRUD read converts self to dictionary
+# returns dictionary
+def read(self):
+   return {
+       "userID": self.userID,
+       "name": self.name,
+       "email": self.email,
+       "password": self.password,
+       "phone": self.phone,
+       "query": "by_alc"  # This is for fun, a little watermark
+   }
+
+# CRUD update: updates users name, password, phone
+# returns self
+def update(self, name, password="", phone=""):
+   """only updates values with length"""
+   if len(name) > 0:
+       self.name = name
+   if len(password) > 0:
+       self.password = password
+   if len(phone) > 0:
+       self.phone = phone
+   db.session.commit()
+   return self
+
+# CRUD delete: remove self
+# None
+def delete(self):
+   db.session.delete(self)
+   db.session.commit()
+   return None
+```
+
+FETCH: Fetch is a command used in SQL (Structured Query Language) to retrieve rows of data. The cursor goes through each row sequentially and fetch finds the selected row from the cursor. 
+
+API/Library: API (Application Programming Interface) is a software that allows two applications to communicate with each other in order to perform functions that allow the applications to share data. Libraries are collections of data, programs, and functions that can stored as reference for programming code. 
+
+
+Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class. 
+
+
+API Example with method:
+```
+@app.route('/kaavya/',methods=['GET', 'POST'])
+def kaavya():
+   url = "https://quotes15.p.rapidapi.com/quotes/random/"
+
+   headers = {
+   'x-rapidapi-host': "quotes15.p.rapidapi.com",
+   'x-rapidapi-key': "4bb3809bf7msh948c9bbf8c0eb81p114fecjsn20d2fe36897b"
+   }
+
+   response = requests.request("GET", url, headers=headers)
+   return render_template("kaavya.html", quotes=response.json())
+   print(response.text)
+```
+
+OOP: OOP (Object-Oriented Programming) is a programming model that organizes software design around objects and data, not functions and logic.
+
+Class: A class is written to create an OOP language. 
+
+OOP and Class Example Code that also includes CRUD:
+```
+class UsersAPI:
+   # class for create/post
+   class _Create(Resource):
+       def post(self, name, email, password, phone):
+           po = Users(name, email, password, phone)
+           person = po.create()
+           if person:
+               return person.read()
+           return {'message': f'Processed {name}, either a format error or {email} is duplicate'}, 210
+
+   # class for read/get
+   class _Read(Resource):
+       def get(self):
+           return users_all()
+
+   # class for read/get
+   class _ReadILike(Resource):
+       def get(self, term):
+           return users_ilike(term)
+
+   # class for update/put
+   class _Update(Resource):
+       def put(self, email, name):
+           po = user_by_email(email)
+           if po is None:
+               return {'message': f"{email} is not found"}, 210
+           po.update(name)
+           return po.read()
+
+   class _UpdateAll(Resource):
+       def put(self, email, name, password, phone):
+           po = user_by_email(email)
+           if po is None:
+               return {'message': f"{email} is not found"}, 210
+           po.update(name, password, phone)
+           return po.read()
+
+   # class for delete
+   class _Delete(Resource):
+       def delete(self, userid):
+           po = user_by_id(userid)
+           if po is None:
+               return {'message': f"{userid} is not found"}, 210
+           data = po.read()
+           po.delete()
+           return data
+```
+
+Objects: An object is a type of abstract data. It has a state, which is data, and a behavior, which is code. It can be a variable, data structure, function, or method. 
+
+Procedures/Functions: A procedure is a process to which a set of commands in code is carried out and a task is performed. A function is a type of procedure that is carried out. In javascript, a function is depicted by the code func(), and in python a function is depicted by the code def. A procedure is returned when the code is instructed to leave a certain part in the procedure and go back to the main part of the procedure. 
+
+Procedure/Function Example Code:
+```
+<script type="text/javascript">
+   function changeImg() {
+       var image = document.getElementById('myImg');
+       if (image.src.match("/static/design/kaavyanomask.jpg")) {
+           image.src = "/static/design/kaavyamask.jpg";
+       }
+       else {
+           image.src = "/static/design/kaavyanomask.jpg";
+       }
+   }
+
+</script>
+```
+
+Data/procedural abstraction: Data abstraction is the separation from the user interface and the internal code. Procedures are often used in data abstraction to control what happens on the user interface. For example, a procedure is used to give an output if a button is clicked on the user interface. 
+
+Data/procedural Abstraction Example Code (Logic Gates):
+```
+{% set imageList = ["andgate.png", "nandgate.png", "orgate.png", "norgate.png", "xorgate.png", "notgate.png"]  %}
+{% set textList = ["And Gate", "Nand Gate", "Or Gate", "Nor Gate", "Xor Gate", "Not Gate"] %}
+{% set result = ["0", "1", "0", "1", "0", "1"]  %}
+{% set gate = ["and0", "nand0", "or0", "nor0", "xor0", "not0"] %}
+{% set textGate = ["and", "nand", "or", "nor", "xor", "not"] %}
+
+
+{% block meta %}
+<script>
+   function myFunction(){
+
+       // if a and b then set inner html to be 1 if true also do value
+       const x = document.getElementById("boxA")
+       const y = document.getElementById("boxB")
+       if (x.checked && y.checked){ // if x is checked and y is checked
+           document.getElementById("and").innerHTML = "1";
+       }
+       else { // if none or one are checked
+           document.getElementById("and").innerHTML = "0";
+       }
+       if (!(x.checked && y.checked)){ // if not and (if none or one are checked)
+           document.getElementById("nand").innerHTML = "1";
+       }
+       else { // if and
+           document.getElementById("nand").innerHTML = "0";
+       }
+       if (x.checked || y.checked){ // if x or y is checked
+           document.getElementById("or").innerHTML = "1";
+       }
+       else { // if none are checked
+           document.getElementById("or").innerHTML = "0";
+       }
+       if (!(x.checked || y.checked)){ // if not or (if none are checked)
+           document.getElementById("nor").innerHTML = "1";
+       }
+       else { // if one or both are checked
+           document.getElementById("nor").innerHTML = "0";
+       }
+       if ( ( x.checked && !y.checked ) || ( !x.checked && y.checked ) ){ // if xor (if one is checked but not both)
+           document.getElementById("xor").innerHTML = "1";
+       }
+       else { // if none or both are checked
+           document.getElementById("xor").innerHTML = "0";
+       }
+       if (!x.checked){
+           document.getElementById("not").innerHTML = "1";
+       }
+       else {
+           document.getElementById("not").innerHTML = "0";
+       }
+   }
+</script>
+{% endblock %}
+
+<h1 class="text-center">Logic Gates Lab</h1>
+<div class="row">
+   <div class="col-3">
+       <form name="form" method="POST">
+           <label>
+               <span>A</span>
+               <input type="checkbox" name="A" class="inline checkbox" id="boxA" value="1">
+           </label>
+
+           <label>
+               <span>B</span>
+               <input type="checkbox" name="B" class="incline checkbox" id="boxB" value="1">
+           </label>
+
+           <input type="button" onclick="myFunction()" value="Show">
+       </form>
+   </div>
+   <table>
+   <div class="col-9">
+       {% for item in imageList %}
+       <tr>
+           <td class="col-3">
+               <img class="img-fluid" id="{{ gate[loop.index0] }}" alt="" width="256" height="Auto" src="/static/assets/images/{{ item }}" >
+           </td>
+           <td class="col-3"> {{ textList[loop.index0] }}</td>
+           <td id="{{ textGate[loop.index0] }}" class="col-3">{{ result[loop.index0] }}</td>
+       </tr>
+       {% endfor %}
+       </table>
+</div>
+```
+
+Sort: Sorting is an algorithm that puts lists in a specific order. 
+
+Search-Linear/Binary: Binary search is when a set of data is divided in half over and over again until the desired data value is found. Linear search is when each value in a data set is examined in order until a match is made with the desired value. Linear search helps find out the length of the data set. 
+
+Linear Search and Sorting Code Example:
+```
+def users_all_sql():
+   table = db.session.execute('select * from users')
+   json_ready = sqlquery_2_list(table)
+   return json_ready
+
+
+# SQLAlchemy extract users from database matching term
+def users_ilike(term):
+   """filter Users table by term into JSON list (ordered by User.name)"""
+   term = "%{}%".format(term)  # "ilike" is case insensitive and requires wrapped  %term%
+   table = Users.query.order_by(Users.name).filter((Users.name.ilike(term)) | (Users.email.ilike(term)))
+   return [peep.read() for peep in table]
+
+
+# SQLAlchemy extract single user from database matching ID
+def user_by_id(userid):
+   """finds User in table matching userid """
+   return Users.query.filter_by(userID=userid).first()
+
+
+# SQLAlchemy extract single user from database matching email
+def user_by_email(email):
+   """finds User in table matching email """
+   return Users.query.filter_by(email=email).first()
+
+# ALGORITHM to convert the results of an SQL Query to a JSON ready format in Python
+def sqlquery_2_list(rows):
+   out_list = []
+   keys = rows.keys()  # "Keys" are the columns of the sql query
+   for values in rows:  # "Values" are rows within the SQL database
+       row_dictionary = {}
+       for i in range(len(keys)):  # This loop lines up K, V pairs, same as JSON style
+           row_dictionary[keys[i]] = values[i]
+       row_dictionary["query"] = "by_sql"  # This is for fun a little watermark
+       out_list.append(row_dictionary)  # Finally we have a out_list row
+   return out_list
 ```
