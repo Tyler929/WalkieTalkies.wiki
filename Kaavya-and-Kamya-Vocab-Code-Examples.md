@@ -56,6 +56,9 @@ Lossless Compression: Is essentially when the file size gets compressed but the 
 Lossy Compression: Lossy compression is compressing data in the file by deleting actual things within the file. You are essentially loosing part of the file. In an image that would be taking out pixels within the image to make a less clear image but you can still tell what it is. An example of this is within the RGB lab in which we manipulated the image data to save space.
 
 Parallel Computing: Is a computer processing technique that processes multiple parts of the program at the same time. The computer can break down multiple complex processes them in components to create a faster and more efficient processing system. This can be done in two ways synchronously and asynchronously.
+
+Asynch: Is a type of parallel processing that allows one to go to another task or procedure in the code while the other one is finishing this is shown in our crud database where the data is being fetched asynchronously and then expressed.
+
 This is an example from our search.html in which the search bar you can fetch data asynchronously using parallel processing allowing the computer to break down the data and giving out an output  
 ```
   function search_data() {
@@ -110,9 +113,11 @@ Distributed computing: is computing done across multiple computer networks in wh
 
 ![Distributed Computing](https://composingprograms.com/img/clientserver.png)
 
-GET: Asks the server to retrieve some sort of data 
-POST: Is to submit and process the data into the server 
-The earliest example of this can be seen through the greet page. First we get so after the person puts in their name the server takes in that data and post which is post the data into the server or in this case on the computer. We call get and post as ids within the HTML to express the Greet Code.
+GET: Asks the server to retrieve some sort of data.
+ 
+POST: Is to submit and process the data into the server. 
+
+The earliest example of this can be seen through the greet page. First we get so after the person puts in their name the server takes in that data and post which is post the data into the server or in this case on the computer. We call greet and post as ids within the HTML to express the Greet Code.
 '''
 @app.route('/kamya', methods=['GET', 'POST'])
 def kamya():
@@ -123,5 +128,18 @@ def kamya():
             return render_template("kamya.html", name2=name)
     # starting and empty input default
     return render_template("kamya.html", name2="World")
+
+HTML
+<div class="col-12">
+        <p>Hello, {{name2}}!</p>
+    </div>
+
+    <div class="col-12">
+        <form action="/kamya" id="greet" method="POST" >
+            <label for="name">Type a greeting name?</label>
+            <input name="name" id="name">
+            <input type="submit" value="Greetings!">
+        </form>
+    </div>
 ```
 
