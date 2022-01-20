@@ -106,3 +106,4 @@ This is an example from our search.html in which the search bar you can fetch da
     </script>
 ```  
 Distributed computing: is computing done across multiple computer networks in which a group of computers works together to break down or express data. An example is the web when we deployed the website to the World Wide Web by doing so we are opening up a cluster of computers to take the code and data from our website and expressing it through python, javascript, html, and css. Although we did not implement this in our code yet maybe we could have a multiplayer game based on art to express distributed computing.
+![Distributed Computing](https://composingprograms.com/img/clientserver.png)
