@@ -9,7 +9,7 @@ MVC, **CRUD, FETCH**, Async, REST, **API/Library**
 Hexadecimal: 
 
 Binary:
-What is ** binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of** 0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a ** nibble**
+What is** binary/bit/byte/nibble**: It is a numbering system in computing that uses a series of** 0 and 1's** which also can be classified as a bit. 0 Is when the bit is off and 1 is when the bit is on. Here is an example from the binary lab in which the lightbulb turns on when we turn on a bit and turns off the bit when we turn off the light bulb. If we use the negative one button on the top it turns on all the bits. There is 8 **bits** in a **byte** and there are four bits in a ** nibble**
 
 Here is a table describing bit/nibble/byte
 it uses base 2 in order to calculate the binary numbers into decimal values
@@ -105,4 +105,4 @@ This is an example from our search.html in which the search bar you can fetch da
         }
     </script>
 ```  
-Distributed computing: is computing done across multiple computer networks in which a group of computers works together to break down or express data. An example is the web when we deployed the website to the World Wide Web by doing so we are opening up a cluster of computers to take the code and data from our website and expressing it through python, javascript, html, and css.
+Distributed computing: is computing done across multiple computer networks in which a group of computers works together to break down or express data. An example is the web when we deployed the website to the World Wide Web by doing so we are opening up a cluster of computers to take the code and data from our website and expressing it through python, javascript, html, and css. Although we did not implement this in our code yet maybe we could have a multiplayer game based on art to express distributed computing.
