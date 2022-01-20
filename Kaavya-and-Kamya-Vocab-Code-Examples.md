@@ -51,6 +51,58 @@ it uses base 2 in order to calculate the binary numbers into decimal values
 hex = parseInt(binary, 2).toString(16);
         document.getElementById('hexadecimal').innerHTML = hex;
 ```
-Lossless Compression: Is essentially when the file size gets compressed but the integrity of the file does not get impacted. An example of this is within the RGB lab in which we manipulated the image data to save space. Another example is when we download files when we download files in a zip it is compresses the data. 
+Lossless Compression: Is essentially when the file size gets compressed but the integrity of the file does not get impacted.  Another example is when we download files when we download files in a zip it is compresses the data. 
 
-Lossy Compression:
+Lossy Compression: Lossy compression is compressing data in the file by deleting actual things within the file. You are essentially loosing part of the file. In an image that would be taking out pixels within the image to make a less clear image but you can still tell what it is. An example of this is within the RGB lab in which we manipulated the image data to save space.
+
+Parallel Computing: Is a computer processing technique that processes multiple parts of the program at the same time. The computer can break down multiple complex processes them in components to create a faster and more efficient processing system. This can be done in two ways synchronously and asynchronously.
+This is an example from our search.html in which the search bar you can fetch data asynchronously using parallel processing allowing the computer to break down the data and giving out an output  
+```
+  function search_data() {
+            // fetch standard requires data set to a name-value pair
+            const term = document.getElementById("term");
+            const body = {
+                term: term.value
+            };
+
+            // fetch call with header options
+            fetch('/crud/search/term/', {
+                method: "POST",
+                credentials: "include",
+                body: JSON.stringify(body),
+                cache: "no-cache",
+                headers: new Headers({
+                    "content-type": "application/json"
+                })
+            })
+                // async then replies with response header
+                .then(function (response) {
+                    // prepare HTML search result container for new output
+                    const resultContainer = document.getElementById("result");
+                    // clean up from previous search
+                    while (resultContainer.firstChild) {
+                        resultContainer.removeChild(resultContainer.firstChild);
+                    }
+                    // trap error response from Web API
+                    if (response.status !== 200) {
+                        const errorMsg = 'Database response error: ' + response.status;
+                        console.log(errorMsg);
+                        const div = document.createElement("div");
+                        div.innerHTML = errorMsg;
+                        resultContainer.appendChild(div);
+                        return;
+                    }
+                    // response contains valid result
+                    response.json().then(function(data) {
+                        // loop through JSON and build HTML output
+                        for (let i = 0; i < data.length; i++) {
+                            const div = document.createElement("div");
+                            div.innerHTML = data[i].name + ' ' + data[i].email;
+                            resultContainer.appendChild(div);
+                        }
+                    })
+                })
+        }
+    </script>
+```  
+Distributed computing
