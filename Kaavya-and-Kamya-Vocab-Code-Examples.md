@@ -170,3 +170,4 @@ def kamya():
     return render_template("kamya.html", word=response.json())
     print(response.text)
 ```
+Attribute: Is within the HTML in which can be called upon in when changing the Dom. For example some HTML attributes can be an A tag SRC for images and href for links are all attributes in html
