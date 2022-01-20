@@ -140,4 +140,15 @@ def kamya():
         </form>
     </div>
 ```
+MVC: Model view controller
 
+This is essentially the building blocks that you build your code with for example. By importing requests or packages within python you can be able to express and code from there because the packages have be downloaded. For example if we were to use the jokes API as an example we would say import jokes to import the list of jokes for our api then you would be able to bulid your api because now python has all the data it needs. 
+
+```
+from flask import Flask, render_template, request
+from __init__ import app
+import requests
+from image import image_data
+from crud.app_crud import app_crud
+from pathlib import Path
+``` 
