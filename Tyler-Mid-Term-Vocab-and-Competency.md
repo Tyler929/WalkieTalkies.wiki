@@ -79,23 +79,24 @@ Example of binary elements in code:
 
 Data abstraction: A process of hiding unwanted or irrelevant details from the end-user.
 
-Lossless/Lossy Compression: 
+Lossless Compression: Compressing data (the file) without losing data
+
+ex: downloaded files
+
+Lossy Compression: Compressing data (the file) by deleting data within the data 
 
 ex: 
 from PIL import Image
 im = Image.open('x.jpg')
 im.save('x.jpg',"JPEG", quality=70)
 
-
-
-
-
-
 Metadata: 
 
 Computer Network:
 
-Parallel/Distributed computing:
+Parallel computing: 
+
+Distributed computing:
 
 Protocol:
 
