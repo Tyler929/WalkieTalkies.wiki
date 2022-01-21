@@ -104,6 +104,8 @@ GET: Asks the server to retrieve a type of data.
 
 POST: Submits and processes the data into the server.
 
+Request/Response: Requests information/data from a server then is given a response from the server, similar to GET and POST with the difference being
+
 Ex:
 
 @app.route('/aboutTyler/', methods=['GET', 'POST'])
@@ -124,17 +126,13 @@ Import: Importing allows reference to external codes or functions
 
 'from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
 
-Web API: 
+Web API: Standing for Application Program Interface, a web API uses HTTP and is similar to a library in the sense it stores data, although it is different as it needs a connection to function.
 
 REST: Is used in HTTP and JSON to GET, POST, and DELETE; changes the DOM when expressing the JSON.
 
 FETCH: Used in SQL (Structured Query Language) and retrieves sections of data. 
 
 Async: A type of parallel processing allowing the user to jump between tasks and procedures. In our CRUD database, we have 
-
-Request: 
-
-Response: 
 
 Blueprints: Allows the program to go through data more efficiently, almost compressing the application. 
 
@@ -160,7 +158,7 @@ Code Sequence:
 
 Procedures/Functions: 
 
-Procedural Abstraction:
+Procedural Abstraction: 
 
 OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
@@ -194,4 +192,5 @@ CRUD: CRUD means to create, read, update and delete.
 
 Sort: Sorting is an algorithm that puts lists in a specific order.
 
-Search-Linear/Binary: 
+Search-Linear/Binary: Search binary identifies the list of middle numbers then splits it into two bounds. Then, it rotates through the list until the wanted number is found
+
