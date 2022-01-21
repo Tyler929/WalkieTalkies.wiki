@@ -42,6 +42,72 @@ Bit: cells of data made up of binary
 
 Nibble: Contains 4 bits (half a byte)
 
-Example of Binary in Code:
+Example of binary elements in code:
 
+
+const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
+        // return string with current value of each bit
+        function getBits() {
+            let bits = "";
+            for(let i = 0; i < BITS; i++) {
+                bits = bits + document.getElementById('digit' + i).value;
+            }
+            return bits;
+        }
+
+        function getBits1() {
+            let bits = "";
+            for(let i = 0; i < BITS; i++) {
+                bits = bits + document.getElementById('sumdigit' + i).value;
+            }
+            return bits;
+        }
+
+        // setter for DOM values
+        function setConversions(binary) {
+            document.getElementById('binary').innerHTML = binary;
+            let signBits = binary.substr(0, 1);
+            let binaryValue = binary.substr(1, binary.length - 1);
+            // DOM assignment to Octal conversion
+            document.getElementById('octal').innerHTML = parseInt(binaryValue, 2).toString(8);
+            // DOM assignment to Hexadecimal conversion
+            document.getElementById('hexadecimal').innerHTML = parseInt(binaryValue, 2).toString(16);
+            // DOM assignment to Decimal conversion
+            if (signBits == 0) {
+                document.getElementById('decimal').innerHTML = parseInt(binaryValue, 2).toString(10);
+            } else {
+                document.getElementById('decimal').innerHTML = (parseInt(binaryValue, 2) - 2 ** (BITS - 1)).toString(10);
+            }
+             /* Hack: show ASCII printable character(s) for each 8 bits
+             DOM assignment by converting decimal https://www.w3schools.com/jsref/jsref_fromcharcode.asp
+             below ASCII for more ideas of where to make changes
+             */
+            // DOM assignment to ASCII conversion
+            document.getElementById('ascii').innerHTML = String.fromCharCode(parseInt(binary, 2)).toString(10);
+            document.getElementById('unicode').innerHTML = AsciiToUnicode(document.getElementById('ascii').innerHTML);
+        }
+
+        function setConversions1(binary) {
+            document.getElementById('binary1').innerHTML = binary;
+            {#let signBits = document.getElementById('firstsumdigit').value;#}
+            let binaryValue = document.getElementById('firstsumdigit').value + binary.substr(0, binary.length);
+            // DOM assignment to Octal conversion
+            document.getElementById('octal1').innerHTML = parseInt(binaryValue, 2).toString(8);
+            // DOM assignment to Hexadecimal conversion
+            document.getElementById('hexadecimal1').innerHTML = parseInt(binaryValue, 2).toString(16);
+            // DOM assignment to Decimal conversion
+            document.getElementById('decimal1').innerHTML = parseInt(binaryValue, 2).toString(10);
+            {#if (signBits == 0) {#}
+            {#    document.getElementById('decimal1').innerHTML = parseInt(binaryValue, 2).toString(10);#}
+            {# else {#}
+            {#    document.getElementById('decimal1').innerHTML = (parseInt(binaryValue, 2) - 2 ** (BITS)).toString(10);#}
+            {# }#}
+            /* Hack: show ASCII printable character(s) for each 8 bits
+            DOM assignment by converting decimal https://www.w3schools.com/jsref/jsref_fromcharcode.asp
+            below ASCII for more ideas of where to make changes
+            */
+            // DOM assignment to ASCII conversion
+            document.getElementById('ascii1').innerHTML = String.fromCharCode(parseInt(binary, 2)).toString(10);
+            document.getElementById('unicode1').innerHTML = AsciiToUnicode(document.getElementById('ascii1').innerHTML);
+        }
 
