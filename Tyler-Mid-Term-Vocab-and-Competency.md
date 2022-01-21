@@ -81,11 +81,15 @@ Data abstraction: A process of hiding unwanted or irrelevant details from the en
 
 Lossless/Lossy Compression: 
 
-ex:
-
+ex: 
 from PIL import Image
 im = Image.open('x.jpg')
 im.save('x.jpg',"JPEG", quality=70)
+
+
+
+
+
 
 Metadata: 
 
