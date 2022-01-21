@@ -102,7 +102,7 @@ HTTP: A type of protocol standing for Hypertext Transfer Protocol.
 
 GET: Asks the server to retrieve a type of data.
 
-POST: This is to submit and process the data into the server.
+POST: Submits and processes the data into the server.
 
 Ex:
 
@@ -118,9 +118,11 @@ def aboutTyler():
 
 Library: Libraries are compilations of all sorts of data including processes, programs, functions, and many more. An example of a library we use may be SQL.
 
-Dependencies: 
+Dependencies: A dependency in code would be a missing library or function which the code depends on to run correctly, "Module not found" is an  example of a dependency.
 
-Import: 
+Import: Importing allows reference to external codes or functions 
+
+'from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
 
 Web API: 
 
@@ -128,7 +130,7 @@ REST: Is used in HTTP and JSON to GET, POST, and DELETE; changes the DOM when ex
 
 FETCH: Used in SQL (Structured Query Language) and retrieves sections of data. 
 
-Async: 
+Async: A type of parallel processing allowing the user to jump between tasks and procedures. In our CRUD database, we have 
 
 Request: 
 
@@ -137,14 +139,14 @@ Response:
 Blueprints: Allows the program to go through data more efficiently, almost compressing the application. 
 
 Ex: 
-# blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
+blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
 app_crud = Blueprint('crud', __name__,
                      url_prefix='/crud',
                      template_folder='templates/crud/',
                      static_folder='static',
                      static_url_path='assets')
 
-MVC: Stands for the Model view controller, 
+MVC: Stands for the Model view controller and are displayed as
 
 From the top of main.py:
 from flask import Flask, render_template, request
@@ -168,8 +170,28 @@ Attribute: A piece of information determining the properties of a field or tag i
 
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
-CRUD: CRUD means to create, read, update and delete, 
+CRUD: CRUD means to create, read, update and delete.
+
+# CRUD update: updates users name, password, phone
+    # returns self
+    def update(self, name, password="", phone=""):
+        """only updates values with length"""
+        if len(name) > 0:
+            self.name = name
+        if len(password) > 0:
+            self.password = password
+        if len(phone) > 0:
+            self.phone = phone
+        db.session.commit()
+        return self
+
+    # CRUD delete: remove self
+    # None
+    def delete(self):
+        db.session.delete(self)
+        db.session.commit()
+        return None
 
 Sort: Sorting is an algorithm that puts lists in a specific order.
 
-Search-Linear/Binary:
+Search-Linear/Binary: 
