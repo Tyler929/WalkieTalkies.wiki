@@ -10,7 +10,7 @@ Bit: cells of data made up of binary
 
 Nibble: Contains 4 bits (half a byte)
 
-Example of binary elements in code:
+Example of binary elements in code: (From Binary Lab)
 
 
         function getBits() {
@@ -77,7 +77,7 @@ Example of binary elements in code:
             document.getElementById('unicode1').innerHTML = AsciiToUnicode(document.getElementById('ascii1').innerHTML);
         }
 
-Data abstraction: A process of hiding unwanted or irrelevant details from the end-user.
+Data abstraction/Objects: A process of hiding unwanted or irrelevant details from the end-user. Objects are a type of data abstraction as they may be anything containing data, functions, variables, or methods.
 
 Lossless Compression: Compressing data (the file) without losing data
 
@@ -116,7 +116,7 @@ def aboutTyler():
     # starting and empty input default
     return render_template("aboutTyler.html", name="World")
 
-Library: Libraries are compilations of all sorts of data including processes, programs, functions, and many more.
+Library: Libraries are compilations of all sorts of data including processes, programs, functions, and many more. An example of a library we use may be SQL.
 
 Dependencies: 
 
@@ -124,7 +124,7 @@ Import:
 
 Web API: 
 
-REST: 
+REST: Is used in HTTP and JSON to GET, POST, and DELETE; changes the DOM when expressing the JSON.
 
 FETCH: Used in SQL (Structured Query Language) and retrieves sections of data. 
 
@@ -136,7 +136,15 @@ Response:
 
 Blueprints: 
 
-MVC: 
+MVC: Stands for Model view controller
+
+From the top of main.py:
+from flask import Flask, render_template, request
+from __init__ import app
+import requests
+from image import image_data
+from crud.app_crud import app_crud
+from pathlib import Path
 
 Code Sequence: 
 
@@ -146,16 +154,14 @@ Procedural Abstraction:
 
 OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
-Class: 
+Class: You would write a class when creating an OOP language.
 
-Attribute:
+Attribute: A piece of information determining the properties of a field or tag in a database or a string of characters in a display.
 
-Method:
-
-Object:
+Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
 CRUD:
 
-Sort:
+Sort: Sorting is an algorithm that puts lists in a specific order.
 
 Search-Linear/Binary:
