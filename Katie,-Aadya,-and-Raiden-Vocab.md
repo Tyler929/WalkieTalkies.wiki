@@ -88,8 +88,6 @@ def image_data(path=Path("static/rgb/"), img_list=None):  # info: path of static
 [RGB On Website](https://drive.google.com/file/d/1l8uRnTh6FGXMLXf24Frtr56xy2bbJlj_/view?usp=sharing)
 
 
-
-
 **TCP/IP:** The two primary components of the Internet Protocol suite and allows for computers to communicate across the Internet and networks.
 
 **Hypertext Transfer Protocol:** a protocol that lets us view and uploads web pages and files on the Web
@@ -245,3 +243,5 @@ An object of the class Users is being created. This object is the database: http
 **Sort:** Sorting helps organize a list or set of items in a specific order. Efficient sorting is important for optimizing the efficiency of other algorithms that require data to be organized.
 
 **Search-Linear/Binary:** Binary Search works by identifying a middle number and splitting the list of numbers into 2 bounds. It repeatedly continues this pattern until the desired number is found. 
+
+
