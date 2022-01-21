@@ -212,6 +212,62 @@ app_crud = Blueprint('crud', __name__,
 
 Metadata: Metadata is a set of data that describes other data. 
 
+Example of Metadata Code:
+```
+ <thead>
+            <tr>
+                <th>Meta Data</th>
+                <th>Image</th>
+                <th>Data</th>
+            </tr>
+            </thead>
+            <tbody>
+            {% for image in images %}
+            <tr>
+                <td>
+                    <div>{{image.file}}</div>
+                    <div>{{image.format}}</div>
+                    <div>{{image.size}}</div>
+                    <div>{{image.label}}</div>
+                    <div>{{image.source}}</div>
+                </td>
+                <td>
+                    <img class="img-responsive py-3" id=img{{loop.index}} alt="" width="256" height="Auto" src="{{image.base64}}" >
+                    <p hidden id="img_orig{{loop.index}}">{{image.base64}}</p>
+                </td>
+                <td>
+                    <div class="overflow-auto" style="height: 256px">
+                        <table class="table">
+                            <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>{{image.mode}}</th>
+                                <th>Hex Code</th>
+                                <th>Binary</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            {% for row in image.data[:256+1] %}
+                            <tr>
+                                <td>{{loop.index}}</td>
+                                <td>{{row}}</td>
+                                <td>{{image.hex_array[loop.index - 1]}}</td>
+                                <td>{{image.binary_array[loop.index - 1]}}
+                            </tr>
+                            {% if loop.index > 256 %}
+                            <tr><td>...</td><td>truncated</td><td>...</td><td>...</td></tr>
+                            {% endif %}
+                            {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+```
+
 Computer Network: A computer network is a set of computers that share resources located on a network. They use communication protocols to communicate with each other digitally
 
 TCP/IP: TCP (Transmission Control Protocol) and IP (Internet Protocol) are communication protocols used by computers to communicate across the internet, and is also used for networking computers. 
