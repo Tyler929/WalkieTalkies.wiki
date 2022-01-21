@@ -45,8 +45,6 @@ Nibble: Contains 4 bits (half a byte)
 Example of binary elements in code:
 
 
-const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
-        // return string with current value of each bit
         function getBits() {
             let bits = "";
             for(let i = 0; i < BITS; i++) {
