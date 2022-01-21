@@ -96,7 +96,7 @@ Computer Network: A system of interconnected computing devices that can exchange
 
 Parallel computing: A computer technique capable of processing several computer processes simontainiusly. 
 
-TCP/IP:
+TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that 
 
 HTTP: A type of protocol standing for Hypertext Transfer Protocol. 
 
@@ -134,9 +134,17 @@ Request:
 
 Response: 
 
-Blueprints: 
+Blueprints: Allows the program to go through data more efficiently, almost compressing the application. 
 
-MVC: Stands for Model view controller
+Ex: 
+# blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
+app_crud = Blueprint('crud', __name__,
+                     url_prefix='/crud',
+                     template_folder='templates/crud/',
+                     static_folder='static',
+                     static_url_path='assets')
+
+MVC: Stands for the Model view controller, 
 
 From the top of main.py:
 from flask import Flask, render_template, request
@@ -160,7 +168,7 @@ Attribute: A piece of information determining the properties of a field or tag i
 
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
-CRUD:
+CRUD: CRUD means to create, read, update and delete, 
 
 Sort: Sorting is an algorithm that puts lists in a specific order.
 
