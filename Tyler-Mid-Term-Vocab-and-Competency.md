@@ -81,7 +81,7 @@ Data abstraction: A process of hiding unwanted or irrelevant details from the en
 
 Lossless Compression: Compressing data (the file) without losing data
 
-ex: downloaded files
+ex: downloaded files off the internet
 
 Lossy Compression: Compressing data (the file) by deleting data within the data 
 
@@ -90,23 +90,19 @@ from PIL import Image
 im = Image.open('x.jpg')
 im.save('x.jpg',"JPEG", quality=70)
 
-Metadata: 
+Metadata: Data that provides information about other data BUT doesn't contain the actual information.
 
-Computer Network:
+Computer Network: A system of interconnected computing devices that can exchange data and share resources with each other using protocols - also distributing computing 
 
-Parallel computing: 
-
-Distributed computing:
-
-Protocol:
+Parallel computing: A computer technique capable of processing several computer processes simontainiusly. 
 
 TCP/IP:
 
-HTTP:
+HTTP: A type of protocol standing for Hypertext Transfer Protocol. 
 
-GET: Asks the server to retrieve some sort of data.
+GET: Asks the server to retrieve a type of data.
 
-POST: Is to submit and process the data into the server.
+POST: This is to submit and process the data into the server.
 
 Ex:
 
@@ -120,7 +116,7 @@ def aboutTyler():
     # starting and empty input default
     return render_template("aboutTyler.html", name="World")
 
-Library: 
+Library: Libraries are compilations of all sorts of data including processes, programs, functions, and many more.
 
 Dependencies: 
 
@@ -130,7 +126,7 @@ Web API:
 
 REST: 
 
-FETCH: 
+FETCH: Used in SQL (Structured Query Language) and retrieves sections of data. 
 
 Async: 
 
@@ -148,9 +144,9 @@ Procedures/Functions:
 
 Procedural Abstraction:
 
-OOP:
+OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
-Class:
+Class: 
 
 Attribute:
 
