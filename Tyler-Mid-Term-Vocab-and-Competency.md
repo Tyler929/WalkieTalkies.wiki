@@ -170,7 +170,7 @@ Method: A method is a procedure in OOP that is related to a message and an objec
 
 CRUD: CRUD means to create, read, update and delete.
 
-# CRUD update: updates users name, password, phone
+'''# CRUD update: updates users name, password, phone
     # returns self
     def update(self, name, password="", phone=""):
         """only updates values with length"""
