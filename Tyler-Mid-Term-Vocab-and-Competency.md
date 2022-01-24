@@ -86,9 +86,11 @@ ex: downloaded files off the internet
 Lossy Compression: Compressing data (the file) by deleting data within the data 
 
 ex: 
-'from PIL import Image
+```
+from PIL import Image
 im = Image.open('x.jpg')
-im.save('x.jpg',"JPEG", quality=70)'
+im.save('x.jpg',"JPEG", quality=70)
+```
 
 Metadata: Data that provides information about other data BUT doesn't contain the actual information.
 
