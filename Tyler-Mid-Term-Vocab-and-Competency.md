@@ -109,7 +109,7 @@ POST: Submits and processes the data into the server.
 Request/Response: Requests information/data from a server then is given a response from the server, similar to GET and POST with the difference being
 
 Ex:
-
+```
 @app.route('/aboutTyler/', methods=['GET', 'POST'])
 def aboutTyler():
     # submit button has been pushed
@@ -119,15 +119,15 @@ def aboutTyler():
             return render_template("aboutTyler.html", name=name)
     # starting and empty input default
     return render_template("aboutTyler.html", name="World")
-
+```
 Library: Libraries are compilations of all sorts of data including processes, programs, functions, and many more. An example of a library we use may be SQL.
 
 Dependencies: A dependency in code would be a missing library or function which the code depends on to run correctly, "Module not found" is an  example of a dependency.
 
 Import: Importing allows reference to external codes or functions 
-
-'from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
-
+```
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
+```
 Web API: Standing for Application Program Interface, a web API uses HTTP and is similar to a library in the sense it stores data, although it is different as it needs a connection to function.
 
 REST: Is used in HTTP and JSON to GET, POST, and DELETE; changes the DOM when expressing the JSON.
