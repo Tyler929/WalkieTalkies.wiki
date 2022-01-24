@@ -6,9 +6,14 @@
 - **Byte:** consists of 8 bits, like `01110100`
 - **Bit:** unit of data that is made up of binary. Each individual digit above is a bit.
 - **Nibble:** Half of a byte (4 bits), for example above it would be `0111` and `0100`
+<br>
+
+![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)
 
 ## Data, Data Abstraction (Aadya)
 Reduces complexity, hides unnecessary details and helps us focus on the main idea.
+
+![](https://prepinsta.com/wp-content/uploads/2021/04/dataabstraction.webp)
 
 # Lossless/Lossy Compression 
 ## Lossless compression (Aadya)
