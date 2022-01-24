@@ -139,13 +139,14 @@ Async: A type of parallel processing allowing the user to jump between tasks and
 Blueprints: Allows the program to go through data more efficiently, almost compressing the application. 
 
 Ex: 
+```
 blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
 app_crud = Blueprint('crud', __name__,
                      url_prefix='/crud',
                      template_folder='templates/crud/',
                      static_folder='static',
                      static_url_path='assets')
-
+```
 MVC: Stands for the Model view controller and are displayed as
 
 ```
