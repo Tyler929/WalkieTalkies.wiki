@@ -148,6 +148,7 @@ app_crud = Blueprint('crud', __name__,
 
 MVC: Stands for the Model view controller and are displayed as
 
+```
 From the top of main.py:
 from flask import Flask, render_template, request
 from __init__ import app
@@ -155,6 +156,7 @@ import requests
 from image import image_data
 from crud.app_crud import app_crud
 from pathlib import Path
+```
 
 Code Sequence: 
 
@@ -172,7 +174,8 @@ Method: A method is a procedure in OOP that is related to a message and an objec
 
 CRUD: CRUD means to create, read, update and delete.
 
-'''# CRUD update: updates users name, password, phone
+```
+# CRUD update: updates users name, password, phone
     # returns self
     def update(self, name, password="", phone=""):
         """only updates values with length"""
@@ -191,6 +194,7 @@ CRUD: CRUD means to create, read, update and delete.
         db.session.delete(self)
         db.session.commit()
         return None
+```
 
 Sort: Sorting is an algorithm that puts lists in a specific order.
 
