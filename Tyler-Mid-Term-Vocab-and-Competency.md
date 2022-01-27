@@ -161,10 +161,14 @@ from pathlib import Path
 
 Code Sequence: Code sequences may be defined as many things, although they are executed with a specific order. Code sequences can look like many things, binary strings, python, java, html, exc... 
 
-Procedures/Functions: 
+Procedures/Functions: A procedure is a block of code that is called to complete a task, procedures also look like many things but one can be described as: 16 is put into sqr, we don't know what sqr is, but we know it square roots the 16 into 4.
 
-Procedural Abstraction: 
-![](https://www.cse.wustl.edu/~cytron/101Pages/f08/Notes/Procedures/rect-diag.gif)
+Procedural Abstraction: When we write code blocks or sections containing code.
+
+Example of procedure:
+![](https://www.cse.wustl.edu/~cytron/101Pages/f08/Notes/Procedures/sqrt-proc.gif)
+https://www.theschoolrun.com/what-are-procedures-and-functions
+
 
 OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
