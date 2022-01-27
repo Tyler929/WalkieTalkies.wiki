@@ -12,6 +12,16 @@ Nibble: Contains 4 bits (half a byte)
 
 ![](https://bekimdauti.files.wordpress.com/2019/10/binary-system.jpg)
 
+```
+hex = parseInt(binary, 2).toString(16);
+        document.getElementById('hexadecimal').innerHTML = hex;
+```
+| Length  | Example |
+| ------------- | ------------- |
+| Bit 1  | 0/1 |
+| Nibble 4 | 1011=11 |
+| Byte 8  | 11111111=256 |
+
 Ex: 10011101101010110
 
 Example of binary elements in code: (From Binary Lab)
