@@ -148,7 +148,7 @@ Web API: Standing for Application Program Interface, a web API uses HTTP and is 
 
 REST: Is used in HTTP and JSON to GET, POST, and DELETE; changes the DOM when expressing the JSON.
 
-FETCH: Used in SQL (Structured Query Language) and retrieves sections of data. 
+FETCH: Used in SQL (Structured Query Language) and retrieves sections of data, basically, it grabs file and downloads them into your repository.
 
 Async: A type of parallel processing allowing the user to jump between tasks and procedures. In our CRUD database, we have 
 
@@ -163,7 +163,7 @@ app_crud = Blueprint('crud', __name__,
                      static_folder='static',
                      static_url_path='assets')
 ```
-MVC: Stands for the Model view controller and are displayed as
+MVC: Stands for the Model view controller and 
 
 ```
 From the top of main.py:
@@ -193,6 +193,7 @@ OOP: Standing for (Object-Oriented Programming), OOP is basically a program mode
 Class: You would write a class when creating an OOP language, its data and functions.
 
 Attribute: A piece of information determining the properties of a field or tag in a database or a string of characters in a display.
+
 
 
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
@@ -234,7 +235,6 @@ print("The sorted list is: ")
 print(student)
 ```
 
-allow computers to communicate --> IP is an adress you input, deployment manager uses it, using the ip adress, they communicate data, 
 
 Search-Linear/Binary: Search binary identifies the list of middle numbers then splits it into two bounds. Then, it rotates through the list until the wanted number is found
 
