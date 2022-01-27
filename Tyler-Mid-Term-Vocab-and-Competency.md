@@ -172,15 +172,19 @@ Procedures/Functions: A procedure is a block of code that is called to complete 
 Procedural Abstraction: When we write code blocks or sections containing code.
 
 Example of procedure:
+
 ![](https://www.cse.wustl.edu/~cytron/101Pages/f08/Notes/Procedures/sqrt-proc.gif)
-https://www.theschoolrun.com/what-are-procedures-and-functions
+
+![](https://www.theschoolrun.com/sites/theschoolrun.com/files/u9/procedures_repeated_code.png)
 
 
 OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
-Class: You would write a class when creating an OOP language.
+Class: You would write a class when creating an OOP language, its data and functions.
 
 Attribute: A piece of information determining the properties of a field or tag in a database or a string of characters in a display.
+
+
 
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
