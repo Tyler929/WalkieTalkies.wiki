@@ -210,7 +210,7 @@ CRUD: CRUD means to create, read, update and delete.
 Sort: Sorting is an algorithm that puts lists in a specific order.
 #declaring a list of students
 ```
-student = ['Mark','John','Taylor','Donald','Joseph','Albert','Cameron']
+student = ['Tyler','Katie','Mortensen','Naidu','Joseph','Albert','Cameron']
 print("The original list is: ")
 print(student)
 #sorting the list
