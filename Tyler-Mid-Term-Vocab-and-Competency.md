@@ -127,7 +127,7 @@ Library: Libraries are compilations of all sorts of data including processes, pr
 
 Dependencies: A dependency in code would be a missing library or function which the code depends on to run correctly, "Module not found" is an  example of a dependency.
 
-Import: Importing allows reference to external codes or functions 
+Import: Importing allows reference to external codes or functions, one can import anything such as modules, web frameworks (ex: flask). When creating an Api, one must import the requests module which sends HTTP requests using Python. 
 ```
 from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
 ```
