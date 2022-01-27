@@ -159,11 +159,12 @@ from crud.app_crud import app_crud
 from pathlib import Path
 ```
 
-Code Sequence: 
+Code Sequence: Code sequences may be defined as many things, although they are executed with a specific order. Code sequences can look like many things, binary strings, python, java, html, exc... 
 
 Procedures/Functions: 
 
 Procedural Abstraction: 
+![](https://www.cse.wustl.edu/~cytron/101Pages/f08/Notes/Procedures/procedures.html)
 
 OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
