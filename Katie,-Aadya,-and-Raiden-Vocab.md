@@ -13,7 +13,7 @@
 ## Data, Data Abstraction (Aadya)
 Reduces complexity, hides unnecessary details and helps us focus on the main idea.
 
-![](https://prepinsta.com/wp-content/uploads/2021/04/dataabstraction.webp)
+![](https://sqlmentalist.files.wordpress.com/2011/12/image6.png)
 
 # Lossless/Lossy Compression 
 ## Lossless compression (Aadya)
@@ -21,6 +21,8 @@ Reduces the number of bits stored or transmitted while guaranteeing complete rec
 
 ## Lossy compression (Aadya)
 Significantly reduces the number of bits stored or transmitted, only allowing for the reconstruction of the most important details. 
+
+![](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
 
 ## Metadata (Katie)
 Data, or background information about certain data. 
@@ -32,7 +34,7 @@ Data, or background information about certain data.
 An official procedure or system of rules that act as guidelines for computers systems and networks like HTTP, HTTPS, etc.
 
 ## TCP/IP (Katie)
-The two primary components of the Internet Protocol suite and allows for computers to communicate across the Internet and networks.
+TCP (Transmission Control Protocol) and IP (Internet Protocol) are the two primary components of the Internet Protocol suite and allow for computers to communicate across the Internet and networks.
 
 ## Hypertext Transfer Protocol (Katie)
 A protocol that lets us view and uploads web pages and files on the Web
@@ -41,7 +43,9 @@ A protocol that lets us view and uploads web pages and files on the Web
 Breaking a task into smaller parts by using several processors(on one computer) or computers all working on the same task, similar to distributed computing but includes processors
 
 ## Distributed Computing (Katie)
-Similar to parallel computing, but only uses several computers.
+Similar to parallel computing, but only uses several computers. Computing done across multiple computer networks were computers work together to break down data.
+
+![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 
 ## Computer Network (Katie)
 Interconnected computer networks that can exchange data and share resources with each other. 
@@ -277,5 +281,6 @@ Sorting helps organize a list or set of items in a specific order. Efficient sor
 ## Search-Linear/Binary (Katie)
 Binary Search works by identifying a middle number and splitting the list of numbers into 2 bounds. It repeatedly continues this pattern until the desired number is found. 
 
+![](https://www.displayr.com/wp-content/uploads/2018/05/data-sorting-example.png)
 
 
