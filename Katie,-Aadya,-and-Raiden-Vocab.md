@@ -278,9 +278,11 @@ The model.py file is the backend definition, which means defining table class an
 ## Sort (Katie)
 Sorting helps organize a list or set of items in a specific order. Efficient sorting is important for optimizing the efficiency of other algorithms that require data to be organized.
 
+![](https://www.displayr.com/wp-content/uploads/2018/05/data-sorting-example.png)
+
 ## Search-Linear/Binary (Katie)
 Binary Search works by identifying a middle number and splitting the list of numbers into 2 bounds. It repeatedly continues this pattern until the desired number is found. 
 
-![](https://www.displayr.com/wp-content/uploads/2018/05/data-sorting-example.png)
+
 
 
