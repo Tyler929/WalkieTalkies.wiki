@@ -164,7 +164,7 @@ Code Sequence: Code sequences may be defined as many things, although they are e
 Procedures/Functions: 
 
 Procedural Abstraction: 
-![](https://www.cse.wustl.edu/~cytron/101Pages/f08/Notes/Procedures/procedures.html)
+![](https://www.cse.wustl.edu/~cytron/101Pages/f08/Notes/Procedures/rect-diag.gif)
 
 OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
 
