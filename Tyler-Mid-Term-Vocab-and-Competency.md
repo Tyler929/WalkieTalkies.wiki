@@ -102,9 +102,9 @@ Computer Network: A system of interconnected computing devices that can exchange
 
 Parallel computing: A computer technique capable of processing several computer processes simontainiusly. 
 
-TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that 
+TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that allow computers to communicate --> IP is an address you input, deployment manager uses it, using the ip address, they communicate data across computing devices (Raspberry pi). 
 
-HTTP: A type of protocol standing for Hypertext Transfer Protocol. 
+HTTP: A type of protocol standing for Hypertext Transfer Protocol, we use http code for our projects 
 
 GET: Asks the server to retrieve a type of data.
 
@@ -185,7 +185,6 @@ Class: You would write a class when creating an OOP language, its data and funct
 Attribute: A piece of information determining the properties of a field or tag in a database or a string of characters in a display.
 
 
-
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
 CRUD: CRUD means to create, read, update and delete.
@@ -224,6 +223,8 @@ student.sort()
 print("The sorted list is: ")
 print(student)
 ```
+
+allow computers to communicate --> IP is an adress you input, deployment manager uses it, using the ip adress, they communicate data, 
 
 Search-Linear/Binary: Search binary identifies the list of middle numbers then splits it into two bounds. Then, it rotates through the list until the wanted number is found
 
