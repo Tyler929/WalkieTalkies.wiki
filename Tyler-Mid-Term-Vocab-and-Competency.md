@@ -1,6 +1,6 @@
 ## Vocab
 
-Binary: A series of two numbers; 1's and 0's, 1 represents on and 2 represents off.
+Binary: A series of two numbers; 1's and 0's, 1 represents on and 0 represents off.
 
 HexaDecimal: A system of numbers from 0-9 and Letters A-F, representing data.
 
