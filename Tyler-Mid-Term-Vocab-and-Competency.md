@@ -111,6 +111,8 @@ POST: Submits and processes the data into the server.
 
 Request/Response: Requests information/data from a server then is given a response from the server, similar to GET and POST with the difference being
 
+https://tutorialedge.net/software-eng/what-is-a-rest-api/
+
 Ex:
 ```
 @app.route('/aboutTyler/', methods=['GET', 'POST'])
