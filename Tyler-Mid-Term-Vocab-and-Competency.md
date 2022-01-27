@@ -208,6 +208,17 @@ CRUD: CRUD means to create, read, update and delete.
 ```
 
 Sort: Sorting is an algorithm that puts lists in a specific order.
+#declaring a list of students
+```
+student = ['Mark','John','Taylor','Donald','Joseph','Albert','Cameron']
+print("The original list is: ")
+print(student)
+#sorting the list
+#using the sort() function
+student.sort()
+print("The sorted list is: ")
+print(student)
+```
 
 Search-Linear/Binary: Search binary identifies the list of middle numbers then splits it into two bounds. Then, it rotates through the list until the wanted number is found
 
