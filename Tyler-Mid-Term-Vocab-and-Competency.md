@@ -11,6 +11,7 @@ Bit: cells of data made up of binary
 Nibble: Contains 4 bits (half a byte)
 
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbekimdauti.wordpress.com%2F2019%2F10%2F24%2Fnumbering-systems-and-conversions%2F&psig=AOvVaw20YZFRV5e6fc44BBYIA3gp&ust=1643399356804000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCJC81erZ0vUCFQAAAAAdAAAAABAD)
+
 Ex: 10011101101010110
 
 Example of binary elements in code: (From Binary Lab)
