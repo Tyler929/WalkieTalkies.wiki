@@ -184,7 +184,7 @@ Code Sequence: Code sequences may be defined as many things, although they are e
 
 Procedures/Functions: A procedure is a block of code that is called to complete a task, procedures also look like many things but one can be described as: 16 is put into sqr, we don't know what sqr is, but we know it square roots the 16 into 4.
 
-Procedural Abstraction: When we write code blocks or sections containing code.
+Procedural Abstraction: When we write code blocks or sections containing code and utilize it.
 
 Example of procedure:
 
@@ -193,17 +193,16 @@ Example of procedure:
 ![](https://www.theschoolrun.com/sites/theschoolrun.com/files/u9/procedures_repeated_code.png)
 
 
-OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data.
+OOP: Standing for (Object-Oriented Programming), OOP is basically a program model which organizes software design around data, relys 
 
 Class: You would write a class when creating an OOP language, its data and functions.
 
 Attribute: A piece of information determining the properties of a field or tag in a database or a string of characters in a display.
 
 
-
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
-CRUD: CRUD means to create, read, update and delete. It identify the major functions related to the database.
+CRUD: CRUD means to create, read, update and delete. It identify the major python functions related to the database.
 
 ```
 # CRUD update: updates users name, password, phone
