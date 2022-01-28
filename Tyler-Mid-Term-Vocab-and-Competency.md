@@ -168,7 +168,7 @@ app_crud = Blueprint('crud', __name__,
                      static_folder='static',
                      static_url_path='assets')
 ```
-MVC: Stands for the Model view controller and 
+MVC: Stands for the Model view controller and manipulates the logic 3 ways within the program - Model, View, Control. Although Flak is a framework, it uses python instead of MVC.
 
 ```
 From the top of main.py:
