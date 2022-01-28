@@ -108,11 +108,14 @@ im.save('x.jpg',"JPEG", quality=70)
 
 Metadata: Data that provides information about other data BUT doesn't contain the actual information.
 
-Computer Network: A system of interconnected computing devices that can exchange data and share resources with each other using protocols - also distributing computing 
+
+
+Computer Network: PUSD, A system of interconnected computing devices that can exchange data and share resources with each other using protocols - also distributing computing 
 
 Parallel computing: A computer technique capable of processing several computer processes simontainiusly. 
 
-TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that allow computers to communicate --> IP is an address you input, deployment manager uses it, using the ip address, they communicate data across computing devices (Raspberry pi). 
+TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that allow computers to communicate --> IP is an address you input, deployment manager uses it, using the ip address, they communicate data across computing devices (Raspberry pi). The IP is responsible for obtaining the 
+
 
 HTTP: A type of protocol standing for Hypertext Transfer Protocol, we use http code for our projects 
 
@@ -121,6 +124,9 @@ GET: Asks the server to retrieve a type of data.
 POST: Submits and processes the data into the server.
 
 Request/Response: Requests information/data from a server then is given a response from the server, similar to GET and POST with the difference being
+
+![](file:///Users/tylerhickman/Desktop/Screen%20Shot%202022-01-28%20at%2011.40.21%20AM.png)
+
 
 ![](https://images.tutorialedge.net/uploads/rest-api.png)
 
