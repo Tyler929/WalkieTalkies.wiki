@@ -114,10 +114,9 @@ Computer Network: PUSD, A system of interconnected computing devices that can ex
 
 Parallel computing: A computer technique capable of processing several computer processes simontainiusly. 
 
-TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that allow computers to communicate --> IP is an address you input, deployment manager uses it, using the ip address, they communicate data across computing devices (Raspberry pi). The IP is responsible for obtaining the 
+TCP/IP: Both TPC (Transmission Control Protocol) and IP (Internet Protocol) are protocols that allow computers to communicate --> IP is an address you input, deployment manager uses it, using the ip address, they communicate data across computing devices (Raspberry pi). The IP is responsible for obtaining the data while the TCP is responsible for carrying-out or delivering the data.
 
-
-HTTP: A type of protocol standing for Hypertext Transfer Protocol, we use http code for our projects 
+HTTP: A type of protocol standing for Hypertext Transfer Protocol, we use http code for our projects. It can communicate between web browsers and web servers.
 
 GET: Asks the server to retrieve a type of data.
 
@@ -156,7 +155,7 @@ REST: Is used in HTTP and JSON to GET, POST, and DELETE; changes the DOM when ex
 
 FETCH: Used in SQL (Structured Query Language) and retrieves sections of data, basically, it grabs file and downloads them into your repository.
 
-Async: A type of parallel processing allowing the user to jump between tasks and procedures. In our CRUD database, we have 
+Async: A type of parallel processing allowing the user to jump between tasks and procedures. 
 
 Blueprints: Allows the program to go through data more efficiently, almost compressing the application. 
 
@@ -181,7 +180,7 @@ from crud.app_crud import app_crud
 from pathlib import Path
 ```
 
-Code Sequence: Code sequences may be defined as many things, although they are executed with a specific order. Code sequences can look like many things, binary strings, python, java, html, exc... 
+Code Sequence: Code sequences may be defined as many things, although they are executed with a specific order. Code sequences can look like many things in python, java, html, exc... 
 
 Procedures/Functions: A procedure is a block of code that is called to complete a task, procedures also look like many things but one can be described as: 16 is put into sqr, we don't know what sqr is, but we know it square roots the 16 into 4.
 
@@ -204,7 +203,7 @@ Attribute: A piece of information determining the properties of a field or tag i
 
 Method: A method is a procedure in OOP that is related to a message and an object. It is part of a class and includes any object of that class.
 
-CRUD: CRUD means to create, read, update and delete.
+CRUD: CRUD means to create, read, update and delete. It identify the major functions related to the database.
 
 ```
 # CRUD update: updates users name, password, phone
