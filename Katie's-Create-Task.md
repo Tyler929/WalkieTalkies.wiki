@@ -1,4 +1,5 @@
 # Create Task Outline
+### Partner: Nadira Haddach
 ### Idea: RGB Student Art Feature
 [Overview of the CB "Create Performance Task"](https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles)
 - Final program code (created independently or collaboratively)  
