@@ -14,13 +14,25 @@ _Description:_ Rgb with grayscale feature (Katie made) that dynamically changes 
 _Final Program Code Requirements:_
 - Instructions for input from one of the following:
 - - the user (including user actions that trigger events)
-- - **Example:**
+- - **Example:** in [rgb.html](https://github.com/Tyler929/WalkieTalkies/blob/main/templates/rgb.html) (button that toggles grayscale and regular image by user input)
+```
+img class="img-responsive py-3" id=img{{loop.index}} alt="" width="256" height="Auto" src="{{image.base64}}">
+                            <p hidden id="img_orig{{loop.index}}">{{image.base64}}</p>
+                            <button onclick="toggle()">Grayscale!</button>
+```
 <br>
 
 - Use of at least one list (or other collection type) to represent a collection of
 data that is stored and used to manage program complexity and help fulfill
 the program’s purpose
-- - **Example:**
+- - **Example:** in [image.py](https://github.com/Tyler929/WalkieTalkies/blob/main/image.py)
+```
+def image_data(path=Path("static/rgb/"), img_list=None):  # info: path of static images is defaulted
+    if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
+        img_list = [
+            {'source': "Ceramics 2", 'label': "Katie Hickman", 'file': "katiergbbb.jpeg"},
+        ]
+```
 <br>
 
 - At least one procedure that contributes to the program’s intended purpose,
