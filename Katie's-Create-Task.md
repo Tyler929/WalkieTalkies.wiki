@@ -20,6 +20,20 @@ img class="img-responsive py-3" id=img{{loop.index}} alt="" width="256" height="
                             <p hidden id="img_orig{{loop.index}}">{{image.base64}}</p>
                             <button onclick="toggle()">Grayscale!</button>
 ```
+```
+var imageType = 2;
+        function toggle() {
+            if (imageType == 2) {
+                $('#colorscale').hide()
+                $('#grayscale').show()
+                imageType = 1; <!-- allows for toggling back and forth -->
+            } else {
+                $('#grayscale').hide()
+                $('#colorscale').show()
+                imageType = 2; <!-- allows for toggling back and forth -->
+            }
+        }
+```
 <br>
 
 - Use of at least one list (or other collection type) to represent a collection of
