@@ -1,8 +1,46 @@
 # Create Task Outline
 ### Partner: Nadira Haddach
 ### Idea: RGB Student Art Feature
-[Overview of the CB "Create Performance Task"](https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles)
+_Description:_ Rgb with grayscale feature (Katie made) that dynamically changes RGB values. In the process of making pinkscale feature. 
+<br>
+
+
+### [Overview of the CB "Create Performance Task"](https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles)
 - Final program code (created independently or collaboratively)  
 - A video that displays the running of your program and demonstrates functionality you developed (created independently) 
 - Written responses to all the prompts in the performance task (created independently)
 - Scoring guidelines and instructions for submitting your dry run performance task are the same as those on the AP Computer Science Principles Exam page on AP Central.  The differences: document code, answers, and place Video link on Wiki/Jekyll Page; incorporate code into your PBL project.
+
+_Final Program Code Requirements:_
+- Instructions for input from one of the following:
+- - the user (including user actions that trigger events)
+- - **Example:**
+<br>
+
+- Use of at least one list (or other collection type) to represent a collection of
+data that is stored and used to manage program complexity and help fulfill
+the program’s purpose
+- - **Example:**
+<br>
+
+- At least one procedure that contributes to the program’s intended purpose,
+where you have defined:
+- - the procedure’s name
+- - the return type (if necessary)
+- - one or more parameters 
+- - **Example:**
+<br>
+
+- An algorithm that includes sequencing, selection, and iteration that is in the
+body of the selected procedure
+- - **Example:**
+<br>
+
+- Calls to your student-developed procedure
+- - **Example:**
+<br>
+
+- Instructions for output (tactile, audible, visual, or textual) based on input and
+program functionality
+- - **Example:**
+<br>
