@@ -55,18 +55,47 @@ where you have defined:
 - - the return type (if necessary)
 - - one or more parameters 
 - - **Example:**
+```
+var imageType = 2;
+        function toggle() {
+            if (imageType == 2) {
+                $('#colorscale').hide()
+                $('#grayscale').show()
+                imageType = 1; <!-- allows for toggling back and forth -->
+            } else {
+                $('#grayscale').hide()
+                $('#colorscale').show()
+                imageType = 2; <!-- allows for toggling back and forth -->
+            }
+        }
+```
+```
+return img_list  # list is returned with all the attributes for each image dictionary
+```
 <br>
 
 - An algorithm that includes sequencing, selection, and iteration that is in the
 body of the selected procedure
 - - **Example:**
+```
+ img_dict['hex_array_GRAY'] = []
+        img_dict['binary_array_GRAY'] = []
+        # for grayscale binary/hex changes
+        for pixel in img_dict['gray_data']:
+            # hexadecimal conversions
+            hex_value = hex(pixel[0])[-2:] + hex(pixel[1])[-2:] + hex(pixel[2])[-2:]
+            hex_value = hex_value.replace("x", "0")
+            img_dict['hex_array_GRAY'].append("#" + hex_value)
+            # binary conversions
+            bin_value = bin(pixel[0])[2:].zfill(8) + " " + bin(pixel[1])[2:].zfill(8) + " " + bin(pixel[2])[2:].zfill(8)
+            img_dict['binary_array_GRAY'].append(bin_value)
+```
 <br>
 
 - Calls to your student-developed procedure
 - - **Example:**
-<br>
-
-- Instructions for output (tactile, audible, visual, or textual) based on input and
-program functionality
-- - **Example:**
-<br>
+```
+img class="img-responsive py-3" id=img{{loop.index}} alt="" width="256" height="Auto" src="{{image.base64}}">
+                            <p hidden id="img_orig{{loop.index}}">{{image.base64}}</p>
+                            <button onclick="toggle()">Grayscale!</button>
+```
