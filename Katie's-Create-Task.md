@@ -1,5 +1,4 @@
 # Create Task Outline
-### Partner: Nadira Haddach
 ### Idea: RGB Student Art Feature
 _Description:_ Rgb with grayscale feature (Katie made) that dynamically changes RGB values. In the process of making pinkscale feature. 
 <br>
