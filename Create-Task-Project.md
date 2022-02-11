@@ -24,4 +24,4 @@ Tyler’s Plan:
 
 - There will be a total of 3 different requirements (easter eggs) to complete the hunt on different pages. 
 
-- clicking on these hidden easter eggs will provide the user with a very important/ famous art fact which will be randomly selected from rotating through a list
+- clicking on these hidden easter eggs will provide the user with a very important/ famous art fact which will be randomly selected from rotating through a list - api.
