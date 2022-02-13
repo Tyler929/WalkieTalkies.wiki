@@ -18,7 +18,7 @@ procedures; abstractions provided by the programming language; APIs)
 * 3 Clues per-question 
 * If person guesses right artist moves to next question/ if person fails they do not move to the next question (procedures/parameter/data abstraction). 
 * If person guesses all correctly will get a "digital" prize at the end where artist will give them a special message. 
-* Restart button is part of** iterating**
+* Restart button is part of iterating
  
 # Implementation 
-Javascript to make into a page/ or python terminal code? 
+Javascript to make into a page/or python terminal code? 
