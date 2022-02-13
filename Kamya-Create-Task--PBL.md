@@ -5,11 +5,11 @@
 Program Requirements
 Your program must demonstrate a variety of capabilities and implement several different language features that, when combined, produce a result that cannot easily be accomplished without computing tools and techniques. Your program should draw upon a combination of mathematical and logical concepts, such as use of numbers, variables, mathematical expressions with arithmetic operators, logical and Boolean operators and expressions, decision statements, iteration, and collections.
 Your program must demonstrate:
-● Use of several effectively integrated mathematical and logical concepts, from the
+* Use of several effectively integrated mathematical and logical concepts, from the
 language you are using
-● Implementation of an algorithm that integrates other algorithms and integrates
+* Implementation of an algorithm that integrates other algorithms and integrates
 mathematical and/or logical concepts
-● Development and use of abstractions to manage the complexity of your program (e.g.,
+* Development and use of abstractions to manage the complexity of your program (e.g.,
 procedures; abstractions provided by the programming language; APIs)
 
 My Idea: Artist guessing game quiz/scavnagerhunt! 
