@@ -12,10 +12,11 @@ mathematical and/or logical concepts
 * Development and use of abstractions to manage the complexity of your program (e.g.,
 procedures; abstractions provided by the programming language; APIs)
 
-My Idea: Artist guessing game quiz/scavnagerhunt! 
+# My Idea: Artist guessing game quiz/scavnagerhunt! 
 * List of randomly selected questions from a list
 * 3 Clues per-question 
 * If person guesses right artist moves to next question/ if person fails they do not move to the next question 
 * If person guesses all correctly will get a "digital" prize at the end. 
  
-
+# Implementation 
+Javascript to make into a page/ or python terminal code? 
