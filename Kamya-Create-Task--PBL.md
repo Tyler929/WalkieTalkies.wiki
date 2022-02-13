@@ -13,10 +13,12 @@ mathematical and/or logical concepts
 procedures; abstractions provided by the programming language; APIs)
 
 # My Idea: Artist guessing game quiz/scavnagerhunt! 
-* List of randomly selected questions from a list (bank of 5 randomized each turn)
+* Person **Imputs** their name (greet code)/ then is directed to game
+* Person chooses from a list/category (pop art, renaissance..ect) of randomly selected questions (bank of 5 randomized each turn)
 * 3 Clues per-question 
-* If person guesses right artist moves to next question/ if person fails they do not move to the next question 
+* If person guesses right artist moves to next question/ if person fails they do not move to the next question (procedures/parameter/data abstraction). 
 * If person guesses all correctly will get a "digital" prize at the end where artist will give them a special message. 
+* Restart button is part of** iterating**
  
 # Implementation 
 Javascript to make into a page/ or python terminal code? 
