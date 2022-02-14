@@ -36,6 +36,6 @@ Tyler’s Plan:
 
 - The next easter egg will be located under the create your own art page. By pressing the blue egg, it triggers the 2nd parts of the easter egg being complete and will prompt you with another random important art/artist fact selected from a list.
 
-![](file:///Users/tylerhickman/Desktop/differnttype.png)
+![file:///Users/tylerhickman/Desktop/differnttype.png](differnttype.png)
 
--The final egg (3/3) will be found on Katie's about page ONLY after clicking her image (2nd image is displayed with golden egg on it). By pressing this egg, it'll complete the scavenger hunt and redirect you to an important art/artist quiz (built in the future not apart of create task project) to test if you learned the facts prompted by previous easter eggs.
+- The final egg (3/3) will be found on Katie's about page ONLY after clicking her image (2nd image is displayed with golden egg on it). By pressing this egg, it'll complete the scavenger hunt and redirect you to an important art/artist quiz (built in the future not apart of create task project) to test if you learned the facts prompted by previous easter eggs.
