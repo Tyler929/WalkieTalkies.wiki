@@ -10,7 +10,7 @@ Tyler’s Plan:
 
 - New html page (artgame.html) will contain the art quiz users can play around with
 
-- Java script quiz - using build quiz function
+- Quiz Creation -> using build quiz function
 
 ```
 <script>
@@ -25,3 +25,7 @@ Tyler’s Plan:
 - There will be a total of 3 different requirements (easter eggs) to complete the hunt on different pages. 
 
 - clicking on these hidden easter eggs will provide the user with a very important/ famous art fact which will be randomly selected from rotating through a list - api.
+
+![](file:///Users/tylerhickman/Desktop/differnttype.png)
+
+- The final egg (3/3) will be found on Katie's about page ONLY after clicking her image (2nd image is displayed with golden egg on it). By pressing this egg, it'll complete the scavenger hunt and redirect you to an important art/artist quiz (built in the future not apart of create task project) to test if you learned the facts prompted by previous easter eggs.
