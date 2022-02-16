@@ -55,17 +55,23 @@ Step 1: cd ~/WalkieTalkies
 
 Step 2: virtualenv -p /usr/bin/python3 WalkieTalkies
 
-Step 3: source WalkieTalkie/bin/activate
+Step 3: source WalkieTalkies/bin/activate
 
 Step 4: git pull
 
-Step 5: Shut down raspberry pi
+Step 5: source WalkieTalkies/bin/activate
 
-Step 6: Turn off raspberry pi and unplug it
+Step 6: pip install -r requirements.txt
 
-Step 7: Plug raspberry pi back in and urn it on
+Step 7: sudo systemctl restart WalkieTalkies.service
 
-Step 8: Type website url into browser and update should be performed
+Step 8: Shut down raspberry pi
+
+Step 9: Turn off raspberry pi and unplug it
+
+Step 10: Plug raspberry pi back in and urn it on
+
+Step 11: Type website url into browser and update should be performed
 
 **Nginx Configuration File**
 
