@@ -1,4 +1,4 @@
-# Create Task Outline
+# Katie's Create Task Outline
 ### Idea: RGB Student Art Feature
 _Description:_ Student art with RGB values and grayscale feature that dynamically changes RGB values. In the process of making pink-scale feature. 
 <br>
@@ -20,19 +20,14 @@ img class="img-responsive py-3" id=img{{loop.index}} alt="" width="256" height="
                             <button onclick="toggle()">Grayscale!</button>
 ```
 ```
-var imageType = 2;
-        function toggle() {
-            if (imageType == 2) {
-                $('#colorscale').hide()
-                $('#grayscale').show()
-                imageType = 1; <!-- allows for toggling back and forth -->
-            } else {
-                $('#grayscale').hide()
-                $('#colorscale').show()
-                imageType = 2; <!-- allows for toggling back and forth -->
-            }
-        }
+<p hidden id="img_pink{{loop.index}}">{{image.base64_PINK}}</p>
+                            <button id="pinkbutton{{loop.index}}" onclick="pinkScale({{loop.index}})">Pinkscale!</button>
 ```
+```
+<p hidden id="img_gray{{loop.index}}">{{image.base64_GRAY}}</p>
+                            <button onclick="toggle()">Back to original :)</button>
+```
+
 <br>
 
 - Use of at least one list (or other collection type) to represent a collection of
@@ -55,6 +50,19 @@ where you have defined:
 - - one or more parameters 
 - - **Example:**
 ```
+ function pinkScale(index) {
+            if (document.getElementById("pinkbutton" + index).innerText == "Pinkscale!") {
+                document.getElementById("img" + index).src = document.getElementById("img_pink" + index).innerText;
+                document.getElementById("pinkbutton" + index).innerText = "Back to Original :)";
+            }
+            else
+            {
+                document.getElementById("img" + index).src = document.getElementById("img_orig" + index).innerText;
+                document.getElementById("pinkbutton" + index).innerText = "Pinkscale!";
+            }
+        }
+```
+```
 var imageType = 2;
         function toggle() {
             if (imageType == 2) {
@@ -67,9 +75,6 @@ var imageType = 2;
                 imageType = 2; <!-- allows for toggling back and forth -->
             }
         }
-```
-```
-return img_list  # list is returned with all the attributes for each image dictionary
 ```
 <br>
 
