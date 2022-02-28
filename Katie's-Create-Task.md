@@ -427,15 +427,21 @@ responses. Instructions for submitting your written responses are available on
 the AP Computer Science Principles Exam Page on AP Central.
 
 **3 a.** Provide a written response that does all three of the following:
-_Approx. 150 words (for all subparts of 3a combined)_
+_Approx. 150 words (for all subparts of 3a combined)_ (143 words)
 
 **i.** Describes the overall purpose of the program
+
+The purpose of my program is to extract RGB, Hex Code, and Binary values from pixels in an image, and then change these pixels into grayscale and pink-scale. My program also displays metadata for the image from a list and has two buttons for the grayscale and pink-scale operations.
 
 **ii.** Describes what functionality of the program is demonstrated in
 the video
 
+In my video, the user pushes the grayscale button and the image turns gray, along with the data values changing to pertain to the new gray image. The user pushes the button, that now says "back to original". The images reverts to normal and the data values follow. Next, the user pushes the pinkscale button and the image turns pink. 
+
 **iii.** Describes the input and output of the program demonstrated in
 the video
+
+In my video, the input is the user pushing the grayscale and pink-scale buttons. The output is the image toggling from normal to gray and from normal to pink when their respective buttons are pressed.
 
 **3 b.** Capture and paste two program code segments you developed during
 the administration of this task that contain a list (or other collection
@@ -445,21 +451,60 @@ _Approx. 200 words (for all subparts of 3b combined, exclusive of program code)_
 **i.** The first program code segment must show how data have been
 stored in the list.
 
+```
+def image_data(path=Path("static/rgb/"), img_list=None):  # info: path of static images is defaulted
+    if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
+        img_list = [
+            {'source': "Ceramics 2", 'label': "Katie Hickman", 'file': "katiergbbb.jpeg"},
+        ]
+```
+
 **ii.** The second program code segment must show the data in the
 same list being used, such as creating new data from the existing
 data or accessing multiple elements in the list, as part of fulfilling
 the program’s purpose.
 
+```
+for img_dict in img_list:
+        # to fix static images
+        file = path / img_dict['file']
+        print(file)
+
+        img_reference = Image.open(file)
+        img_data = img_reference.getdata()  # https://www.geeksforgeeks.org/python-pil-image-getdata/
+        img_dict['format'] = img_reference.format
+        img_dict['mode'] = img_reference.mode
+        img_dict['size'] = img_reference.size
+
+        # info: Conversion of original Image to Base64, a string format that serves HTML nicely
+        img_dict['base64'] = image_formatter(img_reference, img_dict['format'])
+
+        # info: Numpy is used to allow easy access to data of image, python list
+        img_dict['data'] = numpy.array(img_data)
+        img_dict['hex_array'] = []
+        img_dict['binary_array'] = []
+        # grayscale
+        img_dict['gray_data'] = []
+        # pinkscale
+        img_dict['pink_data'] = []
+```
+
 Then, provide a written response that does all three of the following:
 
 **iii.** Identifies the name of the list being used in this response
 
+Name: img_list
+
 **iv.** Describes what the data contained in the list represent in your
 program
+
+The data in my list represents the image file, which is called "Student Image" when displayed on the webpage and "katiergbbb.jpeg" in the list. It also contains the source and label, which is metadata. 
 
 **v.** Explains how the selected list manages complexity in your program
 code by explaining why your program code could not be written, or
 how it would be written differently, if you did not use the list
+
+The selected list manages complexity in my program by preventing rewriting the same code segment for each image in the list. If I did not use the list, my code would be repetitive and would not be as efficient as if I had used my list. 
 
 **3 c.** Capture and paste two program code segments you developed during
 the administration of this task that contain a student-developed
@@ -475,17 +520,53 @@ on the functionality of the procedure
 - Implements an algorithm that includes sequencing, selection,
 and iteration
 
+```
+       function pinkScale(index) {
+            if (document.getElementById("pinkbutton" + index).innerText == "Pinkscale!") {
+                document.getElementById("img" + index).src = document.getElementById("img_pink" + index).innerText;
+                document.getElementById("pinkbutton" + index).innerText = "Back to Original :)";
+            }
+            else
+            {
+                document.getElementById("img" + index).src = document.getElementById("img_orig" + index).innerText;
+                document.getElementById("pinkbutton" + index).innerText = "Pinkscale!";
+            }
+        }
+
+
+average = (pixel[0] + pixel[1] + pixel[2]) // 3
+            if len(pixel) > 3:
+                # grayscale
+                img_dict['gray_data'].append((average, average, average, pixel[3]))
+                # pinkscale
+                img_dict['pink_data'].append((average, 0, average, pixel[3]))
+            else:
+                # grayscale
+                img_dict['gray_data'].append((average, average, average))
+                # pinkscale
+                img_dict['pink_data'].append((average, 0, average))
+```
+
 **ii.** The second program code segment must show where your
 student-developed procedure is being called in your program.
+
+```
+ <p hidden id="img_pink{{loop.index}}">{{image.base64_PINK}}</p>
+ <button id="pinkbutton{{loop.index}}" onclick="pinkScale({{loop.index}})">Pinkscale!</button>
+```
 
 Then, provide a written response that does both of the following:
 
 **iii.** Describes in general what the identified procedure does and how it
 contributes to the overall functionality of the program
 
+In general, the procedure contributes to the overall function of the program because this procedure is the pink-scale function, which is needed to change the pixels in the image from original to pink. The procedure works with the backend python code in image.py to average the red and blue values in a pixel. 
+
 **iv.** Explains in detailed steps how the algorithm implemented in the
 identified procedure works. Your explanation must be detailed
 enough for someone else to recreate it.
+
+First, the procedure appears as "Pinkscale!". The user clicks on the button, and the text on the button is changed to "Back to Original!". The  red and blue values in the pixels are averaged, which means totaled and divided by 3. This looks like the following in RGB format: (average, 0, average). Then, the user clicks on the button that now reads "Back to Original!" and the image returns to its regular RGB values. 
 
 **3 d.** Provide a written response that does all three of the following:
 _Approx. 200 words (for all subparts of 3d combined)_
@@ -496,17 +577,34 @@ different segment of code in the algorithm to execute.
 
 _First call:_
 
+The first call occurs when the user first presses the "Pinkscale!" button. The <button id="pinkbutton{{loop.index}}" onclick="pinkScale({{loop.index}})"> calls the procedure to average the pixels in the original image to make them appear pink. 
+
 _Second call:_
+
+The second call occurs when the user presses the button once more to return the image back to normal. After being clicked once already, the button will read "Back to Original :)". When the user clicks it, the image will revert to normal and the button will read "Pinkscale!" once again. 
+
 
 **ii.** Describes what condition(s) is being tested by each call to the
 procedure
 
 _Condition(s) tested by the first call:_
 
+If the button is clicked and the image is in its original form, the images' pixels will be averaged to appear pink. 
+
+
 _Condition(s) tested by the second call:_
+
+If the button is clicked and the image is in its pink-scale form, the images' pixels will return to normal and look regular once again. 
+
+
 
 **iii.** Identifies the result of each call
 
 _Result of the first call:_
 
+The result of the first call is the pixels in the images averaging to pink. The image appears pink now.
+
+
 _Result of the second call:_
+
+The result of the second call is the pixels returning to normal. The image appears normal now. 
