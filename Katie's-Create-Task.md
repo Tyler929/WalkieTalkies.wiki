@@ -397,6 +397,8 @@ def rgb():
     return render_template('rgb.html', images=image_data(path))
 ```
 
+<br>
+<br>
 
 ## _Video Requirements_: [Link to my video](https://drive.google.com/file/d/1nCfcBggeJ7aSgx1KQXcHplOfPPmASmT9/view?usp=sharing)
 Submit one video file that demonstrates the running of your program as
@@ -413,6 +415,9 @@ your video.
 - - Either .mp4, .wmv, .avi, or .mov format **(.mov)**
 - - No more than 1 minute in length **(59 seconds)**
 - - No more than 30MB in file size **(3.8MB)**
+
+<br>
+<br>
 
 ## _Written Responses_:
 Submit your responses to prompts 3a – 3d, which are described below. Your
