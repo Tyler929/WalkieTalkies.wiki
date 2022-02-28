@@ -426,8 +426,10 @@ is not included in the word count). Collaboration is not allowed on the written
 responses. Instructions for submitting your written responses are available on
 the AP Computer Science Principles Exam Page on AP Central.
 
+**Total word count: 506**
+
 **3 a.** Provide a written response that does all three of the following:
-_Approx. 150 words (for all subparts of 3a combined)_ (143 words)
+_Approx. 150 words (for all subparts of 3a combined)_ 
 
 **i.** Describes the overall purpose of the program
 
