@@ -1,6 +1,6 @@
 # Katie's Create Task Outline
 ### Idea: RGB Student Art Feature
-_Description:_ Student art with RGB values and grayscale feature that dynamically changes RGB values. In the process of making pink-scale feature. 
+_Description:_ Student art with data (RGB, Hex Code, and Binary), grayscale, which dynamically changes RGB values, and pinkscale features.
 <br>
 
 
